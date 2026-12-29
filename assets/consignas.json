@@ -1,0 +1,376 @@
+{
+  "categories": [
+    {
+      "id": "geografia",
+      "name": "Geografía",
+      "consignas": [
+        {"id": "geo_paises_m", "consigna": "Los 18 países soberanos que empiezan con la letra M", "n": 18, "respuestas": ["Macedonia del Norte", "Madagascar", "Malasia", "Malaui", "Maldivas", "Malí", "Malta", "Marruecos", "Mauricio", "Mauritania", "México", "Micronesia", "Moldavia", "Mónaco", "Mongolia", "Montenegro", "Mozambique", "Myanmar"], "aliases": {"Myanmar": ["Birmania"], "Macedonia del Norte": ["Macedonia"]}},
+        {"id": "geo_paises_s", "consigna": "Los 19 países soberanos que empiezan con la letra S", "n": 19, "respuestas": ["San Cristóbal y Nieves", "San Marino", "San Vicente y las Granadinas", "Santa Lucía", "Santo Tomé y Príncipe", "Senegal", "Serbia", "Seychelles", "Sierra Leona", "Singapur", "Siria", "Somalia", "Sri Lanka", "Sudáfrica", "Sudán", "Sudán del Sur", "Suecia", "Suiza", "Surinam"], "aliases": {}},
+        {"id": "geo_exportadores_trigo", "consigna": "Los 10 mayores exportadores de trigo del mundo (según USDA)", "n": 10, "respuestas": ["Rusia", "Canadá", "Australia", "Estados Unidos", "Ucrania", "Argentina", "Kazajistán", "Francia", "Alemania", "India"], "aliases": {"Estados Unidos": ["EE.UU.", "USA"]}},
+        {"id": "geo_capitales_europa", "consigna": "Las 20 capitales de países europeos más pobladas", "n": 20, "respuestas": ["Moscú", "Londres", "París", "Madrid", "Barcelona", "San Petersburgo", "Roma", "Berlín", "Atenas", "Lisboa", "Viena", "Bucarest", "Budapest", "Varsovia", "Estocolmo", "Minsk", "Kiev", "Ámsterdam", "Bruselas", "Copenhague"], "aliases": {}},
+        {"id": "geo_desiertos", "consigna": "Los 10 desiertos más grandes del mundo por superficie", "n": 10, "respuestas": ["Antártico", "Ártico", "Sahara", "Desierto de Arabia", "Gobi", "Kalahari", "Patagonia", "Gran Desierto de Victoria", "Karakum", "Taklamakán"], "aliases": {}},
+        {"id": "geo_rios_mundo", "consigna": "Los 10 ríos más largos del mundo", "n": 10, "respuestas": ["Amazonas", "Nilo", "Yangtsé", "Misisipi-Misuri", "Yeniséi", "Río Amarillo", "Obi", "Paraná", "Mekong", "Amur"], "aliases": {"Misisipi-Misuri": ["Misisipi", "Misuri"]}},
+        {"id": "geo_paises_america_superficie", "consigna": "Los 10 países más grandes de América por superficie", "n": 10, "respuestas": ["Canadá", "Estados Unidos", "Brasil", "Argentina", "México", "Perú", "Colombia", "Bolivia", "Venezuela", "Chile"], "aliases": {"Estados Unidos": ["EE.UU.", "USA"]}},
+        {"id": "geo_paises_mas_poblados", "consigna": "Los 10 países más poblados del mundo", "n": 10, "respuestas": ["India", "China", "Estados Unidos", "Indonesia", "Pakistán", "Nigeria", "Brasil", "Bangladés", "Rusia", "México"], "aliases": {"Estados Unidos": ["EE.UU.", "USA"]}},
+        {"id": "geo_capitales_america", "consigna": "Las 10 capitales más pobladas de América", "n": 10, "respuestas": ["Ciudad de México", "São Paulo", "Buenos Aires", "Río de Janeiro", "Bogotá", "Lima", "Santiago", "Caracas", "La Habana", "Santo Domingo"], "aliases": {"Ciudad de México": ["México DF", "CDMX"]}},
+        {"id": "geo_islas_mas_grandes", "consigna": "Las 10 islas más grandes del mundo", "n": 10, "respuestas": ["Groenlandia", "Nueva Guinea", "Borneo", "Madagascar", "Isla de Baffin", "Sumatra", "Honshu", "Isla Victoria", "Gran Bretaña", "Isla de Ellesmere"], "aliases": {}},
+        {"id": "geo_mares_mundo", "consigna": "Los 8 mares más grandes del mundo", "n": 8, "respuestas": ["Mar de Filipinas", "Mar de Coral", "Mar de Arabia", "Mar de China Meridional", "Mar de Weddell", "Mar Caribe", "Mar Mediterráneo", "Mar de Bering"], "aliases": {}},
+        {"id": "geo_montanas_mas_altas", "consigna": "Las 10 montañas más altas del mundo", "n": 10, "respuestas": ["Everest", "K2", "Kangchenjunga", "Lhotse", "Makalu", "Cho Oyu", "Dhaulagiri", "Manaslu", "Nanga Parbat", "Annapurna"], "aliases": {}},
+        {"id": "geo_paises_c", "consigna": "Los 5 países soberanos que empiezan con la letra C", "n": 5, "respuestas": ["Cabo Verde", "Camboya", "Camerún", "Canadá", "Chad"], "aliases": {}},
+        {"id": "geo_paises_b", "consigna": "Los 10 países soberanos que empiezan con la letra B", "n": 10, "respuestas": ["Bahamas", "Bangladés", "Barbados", "Baréin", "Bélgica", "Belice", "Benín", "Bielorrusia", "Bolivia", "Bosnia y Herzegovina"], "aliases": {}},
+        {"id": "geo_paises_p", "consigna": "Los 10 países soberanos que empiezan con la letra P", "n": 10, "respuestas": ["Países Bajos", "Pakistán", "Palaos", "Panamá", "Papúa Nueva Guinea", "Paraguay", "Perú", "Polonia", "Portugal", "Reino Unido"], "aliases": {}},
+        {"id": "geo_lagos_mundo", "consigna": "Los 10 lagos más grandes del mundo", "n": 10, "respuestas": ["Mar Caspio", "Lago Superior", "Lago Victoria", "Lago Hurón", "Lago Míchigan", "Lago Tanganica", "Lago Baikal", "Gran Lago del Oso", "Lago Malaui", "Gran Lago del Esclavo"], "aliases": {}},
+        {"id": "geo_volcanes", "consigna": "Los 8 volcanes más conocidos del mundo", "n": 8, "respuestas": ["Monte Vesubio", "Monte Etna", "Krakatoa", "Monte Fuji", "Popocatépetl", "Cotopaxi", "Villarrica", "Monte Santa Helena"], "aliases": {}},
+        {"id": "geo_estados_eeuu", "consigna": "Los 10 estados más poblados de Estados Unidos", "n": 10, "respuestas": ["California", "Texas", "Florida", "Nueva York", "Pensilvania", "Illinois", "Ohio", "Georgia", "Carolina del Norte", "Míchigan"], "aliases": {}},
+        {"id": "geo_provincias_argentina", "consigna": "Las 10 provincias más pobladas de Argentina", "n": 10, "respuestas": ["Buenos Aires", "Córdoba", "Santa Fe", "Mendoza", "Tucumán", "Entre Ríos", "Salta", "Misiones", "Chaco", "Corrientes"], "aliases": {}},
+        {"id": "geo_paises_sin_salida", "consigna": "Los 10 países sin salida al mar más grandes del mundo", "n": 10, "respuestas": ["Kazajistán", "Mongolia", "Chad", "Níger", "Malí", "Etiopía", "Bolivia", "Zambia", "Afganistán", "Sudán del Sur"], "aliases": {}},
+        {"id": "geo_peninsulas", "consigna": "Las 8 penínsulas más conocidas del mundo", "n": 8, "respuestas": ["Península ibérica", "Península itálica", "Península de Florida", "Península de Yucatán", "Península arábiga", "Península escandinava", "Península de Corea", "Península de Baja California"], "aliases": {}},
+        {"id": "geo_ciudades_mas_grandes", "consigna": "Las 10 ciudades más pobladas del mundo", "n": 10, "respuestas": ["Tokio", "Delhi", "Shanghái", "São Paulo", "Ciudad de México", "El Cairo", "Mumbai", "Pekín", "Daca", "Osaka"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "cine",
+      "name": "Cine",
+      "consignas": [
+        {"id": "cine_brad_pitt", "consigna": "Las 15 películas más conocidas donde actuó Brad Pitt", "n": 15, "respuestas": ["Thelma & Louise", "Entrevista con el vampiro", "Se7en", "12 monos", "El club de la lucha", "Snatch", "Ocean's Eleven", "Troya", "Sr. y Sra. Smith", "El curioso caso de Benjamin Button", "Bastardos sin gloria", "Guerra mundial Z", "Había una vez en Hollywood", "Deadpool 2", "Moneyball"], "aliases": {"Se7en": ["Seven", "Pecados capitales"]}},
+        {"id": "cine_sagas_taquilleras", "consigna": "Las 10 sagas de películas más taquilleras de la historia", "n": 10, "respuestas": ["Avatar", "Star Wars", "Jurassic World", "Spider-Man", "El señor de los anillos", "El Hobbit", "Deadpool", "Batman: El caballero de la noche", "Vengadores", "Rápido y furioso"], "aliases": {"Vengadores": ["Avengers", "Los Vengadores"]}},
+        {"id": "cine_directores", "consigna": "Los 12 directores de cine más reconocidos de la historia", "n": 12, "respuestas": ["Steven Spielberg", "Martin Scorsese", "Quentin Tarantino", "Christopher Nolan", "James Cameron", "Ridley Scott", "Alfred Hitchcock", "Francis Ford Coppola", "Pedro Almodóvar", "Guillermo del Toro", "Stanley Kubrick", "Woody Allen"], "aliases": {}},
+        {"id": "cine_peliculas_oscar", "consigna": "Las 13 películas ganadoras del Óscar a Mejor Película más conocidas", "n": 13, "respuestas": ["Titanic", "Gladiador", "El señor de los anillos: El retorno del rey", "Forrest Gump", "El padrino", "La lista de Schindler", "Braveheart", "Slumdog Millionaire", "El discurso del rey", "Birdman", "Moonlight", "Parásitos", "Nomadland"], "aliases": {}},
+        {"id": "cine_actores", "consigna": "Los 12 actores de Hollywood más reconocidos", "n": 12, "respuestas": ["Tom Hanks", "Leonardo DiCaprio", "Brad Pitt", "Robert De Niro", "Al Pacino", "Meryl Streep", "Scarlett Johansson", "Tom Cruise", "Denzel Washington", "Morgan Freeman", "Anthony Hopkins", "Jack Nicholson"], "aliases": {}},
+        {"id": "cine_peliculas_animadas", "consigna": "Las 10 películas animadas más reconocidas de Disney/Pixar", "n": 10, "respuestas": ["El Rey León", "Toy Story", "Buscando a Nemo", "Shrek", "Frozen", "Up", "Coco", "Intensamente", "Los Increíbles", "La Bella y la Bestia"], "aliases": {}},
+        {"id": "cine_peliculas_mas_taquilleras", "consigna": "Las 10 películas más taquilleras de la historia", "n": 10, "respuestas": ["Avatar", "Avengers: Endgame", "Titanic", "Star Wars: El despertar de la fuerza", "Avengers: Infinity War", "Spider-Man: No Way Home", "Jurassic World", "El Rey León (2019)", "Frozen II", "Top Gun: Maverick"], "aliases": {"Avengers: Endgame": ["Vengadores: Endgame"], "Avengers: Infinity War": ["Vengadores: Infinity War"]}},
+        {"id": "cine_peliculas_terror", "consigna": "Las 10 películas de terror más conocidas", "n": 10, "respuestas": ["El Exorcista", "Halloween", "Viernes 13", "Pesadilla en Elm Street", "El Resplandor", "Psicosis", "Scream", "Saw", "Actividad Paranormal", "It"], "aliases": {}},
+        {"id": "cine_peliculas_ciencia_ficcion", "consigna": "Las 10 películas de ciencia ficción más conocidas", "n": 10, "respuestas": ["Star Wars", "Matrix", "Blade Runner", "Interestelar", "Origen", "E.T.", "Alien", "Depredador", "Terminator", "Volver al Futuro"], "aliases": {"Matrix": ["The Matrix"]}},
+        {"id": "cine_estudios_cine", "consigna": "Los 8 estudios de cine más conocidos de Hollywood", "n": 8, "respuestas": ["Warner Bros", "Universal", "Paramount", "Disney", "Sony Pictures", "20th Century Fox", "Metro-Goldwyn-Mayer", "DreamWorks"], "aliases": {"20th Century Fox": ["Fox"]}},
+        {"id": "cine_peliculas_infantiles", "consigna": "Las 10 películas infantiles más conocidas", "n": 10, "respuestas": ["El Mago de Oz", "Mary Poppins", "La Novicia Rebelde", "Mi Pobre Angelito", "Harry Potter y la piedra filosofal", "Matilda", "La historia sin fin", "Los Gremlins", "Cazafantasmas", "Volver al Futuro"], "aliases": {"Mi Pobre Angelito": ["Solo en casa", "Home Alone"]}},
+        {"id": "cine_tarantino", "consigna": "Las 10 películas dirigidas por Quentin Tarantino", "n": 10, "respuestas": ["Perros de la calle", "Pulp Fiction", "Jackie Brown", "Kill Bill Vol. 1", "Kill Bill Vol. 2", "Death Proof", "Bastardos sin gloria", "Django sin cadenas", "Los ocho más odiados", "Había una vez en Hollywood"], "aliases": {}},
+        {"id": "cine_spielberg", "consigna": "Las 10 películas dirigidas por Steven Spielberg", "n": 10, "respuestas": ["Tiburón", "E.T.", "Indiana Jones", "La lista de Schindler", "Jurassic Park", "Rescatando al soldado Ryan", "Atrápame si puedes", "Minority Report", "La terminal", "Ready Player One"], "aliases": {}},
+        {"id": "cine_scorsese", "consigna": "Las 10 películas dirigidas por Martin Scorsese", "n": 10, "respuestas": ["Taxi Driver", "Toro salvaje", "Buenos muchachos", "Casino", "Gangs of New York", "El aviador", "Los infiltrados", "La isla siniestra", "El lobo de Wall Street", "El irlandés"], "aliases": {}},
+        {"id": "cine_peliculas_romanticas", "consigna": "Las 10 películas románticas más conocidas", "n": 10, "respuestas": ["Titanic", "Diario de una pasión", "Ghost", "Pretty Woman", "Orgullo y prejuicio", "La La Land", "Bajo el sol de la Toscana", "Notting Hill", "Antes del amanecer", "El diario de Bridget Jones"], "aliases": {}},
+        {"id": "cine_peliculas_guerra", "consigna": "Las 10 películas de guerra más conocidas", "n": 10, "respuestas": ["Rescatando al soldado Ryan", "La lista de Schindler", "Apocalypse Now", "Full Metal Jacket", "Platoon", "El pianista", "Dunkerque", "1917", "Black Hawk Down", "Cartas desde Iwo Jima"], "aliases": {}},
+        {"id": "cine_peliculas_western", "consigna": "Las 8 películas del oeste más conocidas", "n": 8, "respuestas": ["El bueno, el malo y el feo", "Por un puñado de dólares", "La diligencia", "Sin perdón", "Bailando con lobos", "El fuera de la ley", "Río Bravo", "Valor de ley"], "aliases": {}},
+        {"id": "cine_actrices", "consigna": "Las 10 actrices de Hollywood más reconocidas", "n": 10, "respuestas": ["Meryl Streep", "Julia Roberts", "Scarlett Johansson", "Angelina Jolie", "Nicole Kidman", "Cate Blanchett", "Sandra Bullock", "Charlize Theron", "Natalie Portman", "Jennifer Lawrence"], "aliases": {}},
+        {"id": "cine_peliculas_epicas", "consigna": "Las 10 películas épicas más conocidas", "n": 10, "respuestas": ["Gladiador", "Braveheart", "El señor de los anillos", "Ben-Hur", "Lawrence de Arabia", "Troya", "300", "El último samurái", "Espartaco", "El paciente inglés"], "aliases": {}},
+        {"id": "cine_peliculas_musicales", "consigna": "Las 10 películas musicales más conocidas", "n": 10, "respuestas": ["Grease", "Mamma Mia", "La La Land", "El mago de Oz", "Sonrisas y lágrimas", "West Side Story", "Chicago", "Moulin Rouge", "Los miserables", "High School Musical"], "aliases": {"Sonrisas y lágrimas": ["La novicia rebelde"]}},
+        {"id": "cine_peliculas_policiales", "consigna": "Las 10 películas policiales más conocidas", "n": 10, "respuestas": ["El padrino", "Buenos muchachos", "Casino", "Scarface", "Los intocables", "Sospechosos habituales", "Se7en", "El silencio de los corderos", "Perfume de mujer", "Training Day"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "literatura",
+      "name": "Literatura",
+      "consignas": [
+        {"id": "lit_coelho", "consigna": "Los 10 libros más conocidos de Paulo Coelho", "n": 10, "respuestas": ["El Alquimista", "El peregrino de Compostela", "El demonio y la señorita Prym", "El don supremo", "El manuscrito encontrado en Accra", "El vencedor está solo", "El zahir", "La bruja de Portobello", "La espía", "Hippie"], "aliases": {}},
+        {"id": "lit_novelas_clasicas", "consigna": "Las 12 novelas clásicas más conocidas de la literatura universal", "n": 12, "respuestas": ["Don Quijote de la Mancha", "Cien años de soledad", "Orgullo y prejuicio", "Crimen y castigo", "Guerra y paz", "Moby Dick", "La Odisea", "Romeo y Julieta", "El gran Gatsby", "1984", "Un mundo feliz", "Madame Bovary"], "aliases": {}},
+        {"id": "lit_autores_latam", "consigna": "Los 10 autores latinoamericanos más reconocidos", "n": 10, "respuestas": ["Gabriel García Márquez", "Julio Cortázar", "Jorge Luis Borges", "Mario Vargas Llosa", "Pablo Neruda", "Isabel Allende", "Octavio Paz", "Carlos Fuentes", "Roberto Bolaño", "Alejandra Pizarnik"], "aliases": {}},
+        {"id": "lit_escritores_mundo", "consigna": "Los 10 escritores universales más reconocidos", "n": 10, "respuestas": ["William Shakespeare", "Miguel de Cervantes", "Charles Dickens", "León Tolstói", "Fiódor Dostoyevski", "Franz Kafka", "Ernest Hemingway", "Jane Austen", "George Orwell", "Mark Twain"], "aliases": {}},
+        {"id": "lit_libros_mas_vendidos", "consigna": "Los 10 libros más vendidos de la historia (excluyendo textos religiosos)", "n": 10, "respuestas": ["Don Quijote de la Mancha", "Historia de dos ciudades", "El señor de los anillos", "El principito", "Harry Potter y la piedra filosofal", "El código Da Vinci", "Cien años de soledad", "Lo que el viento se llevó", "El guardián entre el centeno", "La metamorfosis"], "aliases": {}},
+        {"id": "lit_autores_espanoles", "consigna": "Los 10 autores españoles más reconocidos", "n": 10, "respuestas": ["Miguel de Cervantes", "Federico García Lorca", "Lope de Vega", "Francisco de Quevedo", "Luis de Góngora", "Benito Pérez Galdós", "Antonio Machado", "Juan Ramón Jiménez", "Camilo José Cela", "Arturo Pérez-Reverte"], "aliases": {}},
+        {"id": "lit_generos_literarios", "consigna": "Los 8 géneros literarios más conocidos", "n": 8, "respuestas": ["Novela", "Poesía", "Teatro", "Ensayo", "Cuento", "Crónica", "Biografía", "Fábula"], "aliases": {}},
+        {"id": "lit_libros_borges", "consigna": "Los 8 libros más conocidos de Jorge Luis Borges", "n": 8, "respuestas": ["Ficciones", "El Aleph", "El informe de Brodie", "Historia universal de la infamia", "El libro de arena", "Los conjurados", "La cifra", "El otro, el mismo"], "aliases": {}},
+        {"id": "lit_libros_garcia_marquez", "consigna": "Los 8 libros más conocidos de Gabriel García Márquez", "n": 8, "respuestas": ["Cien años de soledad", "El amor en los tiempos del cólera", "Crónica de una muerte anunciada", "El otoño del patriarca", "Los funerales de la Mamá Grande", "La hojarasca", "El general en su laberinto", "Memoria de mis putas tristes"], "aliases": {}},
+        {"id": "lit_libros_cortazar", "consigna": "Los 8 libros más conocidos de Julio Cortázar", "n": 8, "respuestas": ["Rayuela", "Bestiario", "Las armas secretas", "Final del juego", "Historias de cronopios y de famas", "Libro de Manuel", "62 modelo para armar", "Deshoras"], "aliases": {}},
+        {"id": "lit_libros_saramago", "consigna": "Los 8 libros más conocidos de José Saramago", "n": 8, "respuestas": ["Ensayo sobre la ceguera", "El evangelio según Jesucristo", "La caverna", "Todos los nombres", "El hombre duplicado", "Ensayo sobre la lucidez", "Las intermitencias de la muerte", "Caín"], "aliases": {}},
+        {"id": "lit_poetas", "consigna": "Los 10 poetas más reconocidos de la historia", "n": 10, "respuestas": ["Pablo Neruda", "Federico García Lorca", "Gustavo Adolfo Bécquer", "Rubén Darío", "César Vallejo", "Mario Benedetti", "Octavio Paz", "Jorge Luis Borges", "Antonio Machado", "Walt Whitman"], "aliases": {}},
+        {"id": "lit_libros_infantiles", "consigna": "Los 10 libros infantiles más conocidos", "n": 10, "respuestas": ["El principito", "Alicia en el país de las maravillas", "Peter Pan", "Pinocho", "Harry Potter y la piedra filosofal", "Matilda", "Charlie y la fábrica de chocolate", "El mago de Oz", "La historia sin fin", "Los tres cerditos"], "aliases": {}},
+        {"id": "lit_autores_rusos", "consigna": "Los 8 autores rusos más conocidos", "n": 8, "respuestas": ["León Tolstói", "Fiódor Dostoyevski", "Antón Chéjov", "Aleksandr Pushkin", "Nikolái Gógol", "Iván Turguénev", "Vladimir Nabokov", "Mijaíl Bulgákov"], "aliases": {}},
+        {"id": "lit_libros_siglo_xx", "consigna": "Las 10 novelas más influyentes del siglo XX", "n": 10, "respuestas": ["Ulises", "En busca del tiempo perdido", "La metamorfosis", "1984", "Un mundo feliz", "El gran Gatsby", "Cien años de soledad", "El guardián entre el centeno", "Fahrenheit 451", "La naranja mecánica"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "musica",
+      "name": "Música",
+      "consignas": [
+        {"id": "mus_orquesta_lso", "consigna": "Los 15 instrumentos principales de la Orquesta Sinfónica de Londres", "n": 15, "respuestas": ["Violín", "Viola", "Violonchelo", "Contrabajo", "Flauta", "Flautín", "Oboe", "Corno inglés", "Clarinete", "Fagot", "Trompa", "Trompeta", "Trombón", "Tuba", "Timbales"], "aliases": {"Violonchelo": ["Chelo", "Cello"], "Flautín": ["Piccolo"]}},
+        {"id": "mus_bandas_historicas", "consigna": "Las 10 bandas de rock más históricas e influyentes", "n": 10, "respuestas": ["The Beatles", "The Rolling Stones", "Led Zeppelin", "Pink Floyd", "Queen", "AC/DC", "The Who", "Deep Purple", "Black Sabbath", "Nirvana"], "aliases": {}},
+        {"id": "mus_instrumentos_cuerda", "consigna": "Los 10 instrumentos de cuerda más conocidos", "n": 10, "respuestas": ["Guitarra", "Violín", "Viola", "Violonchelo", "Contrabajo", "Arpa", "Piano", "Ukelele", "Mandolina", "Banjo"], "aliases": {}},
+        {"id": "mus_generos_musicales", "consigna": "Los 10 géneros musicales más conocidos", "n": 10, "respuestas": ["Rock", "Pop", "Jazz", "Blues", "Clásica", "Reggae", "Hip hop", "Country", "Electrónica", "Salsa"], "aliases": {}},
+        {"id": "mus_cantantes_solitistas", "consigna": "Los 10 cantantes solistas más reconocidos de la historia", "n": 10, "respuestas": ["Michael Jackson", "Madonna", "Elton John", "Freddie Mercury", "Frank Sinatra", "Elvis Presley", "Bob Dylan", "David Bowie", "Shakira", "Beyoncé"], "aliases": {}},
+        {"id": "mus_albumes_mas_vendidos", "consigna": "Los 10 álbumes musicales más vendidos de la historia", "n": 10, "respuestas": ["Thriller (Michael Jackson)", "Back in Black (AC/DC)", "The Dark Side of the Moon (Pink Floyd)", "The Bodyguard (varios)", "Bat Out of Hell (Meat Loaf)", "Their Greatest Hits (Eagles)", "Saturday Night Fever (varios)", "Rumours (Fleetwood Mac)", "The Wall (Pink Floyd)", "Led Zeppelin IV (Led Zeppelin)"], "aliases": {}},
+        {"id": "mus_instrumentos_viento", "consigna": "Los 10 instrumentos de viento más conocidos", "n": 10, "respuestas": ["Trompeta", "Saxofón", "Flauta", "Clarinete", "Trombón", "Tuba", "Oboe", "Fagot", "Corno", "Armónica"], "aliases": {}},
+        {"id": "mus_bandas_espanol", "consigna": "Las 10 bandas de rock en español más reconocidas", "n": 10, "respuestas": ["Soda Stereo", "Los Fabulosos Cadillacs", "Café Tacvba", "Maná", "Héroes del Silencio", "Los Prisioneros", "La Renga", "Divididos", "Bersuit Vergarabat", "Molotov"], "aliases": {}},
+        {"id": "mus_beatles_canciones", "consigna": "Las 10 canciones más conocidas de The Beatles", "n": 10, "respuestas": ["Hey Jude", "Let It Be", "Yesterday", "Come Together", "Something", "Help!", "A Hard Day's Night", "Twist and Shout", "Here Comes the Sun", "All You Need Is Love"], "aliases": {}},
+        {"id": "mus_queen_canciones", "consigna": "Las 10 canciones más conocidas de Queen", "n": 10, "respuestas": ["Bohemian Rhapsody", "We Will Rock You", "We Are the Champions", "Somebody to Love", "Don't Stop Me Now", "Radio Ga Ga", "Under Pressure", "I Want to Break Free", "Another One Bites the Dust", "Crazy Little Thing Called Love"], "aliases": {}},
+        {"id": "mus_michael_jackson_canciones", "consigna": "Las 10 canciones más conocidas de Michael Jackson", "n": 10, "respuestas": ["Thriller", "Billie Jean", "Beat It", "Bad", "Smooth Criminal", "Black or White", "Remember the Time", "The Way You Make Me Feel", "Don't Stop 'Til You Get Enough", "Man in the Mirror"], "aliases": {}},
+        {"id": "mus_bandas_metal", "consigna": "Las 10 bandas de metal más conocidas", "n": 10, "respuestas": ["Metallica", "Iron Maiden", "Black Sabbath", "Megadeth", "Slayer", "Judas Priest", "Pantera", "Anthrax", "Motörhead", "Ozzy Osbourne"], "aliases": {}},
+        {"id": "mus_bandas_punk", "consigna": "Las 8 bandas de punk más conocidas", "n": 8, "respuestas": ["Sex Pistols", "The Clash", "Ramones", "Green Day", "The Offspring", "Blink-182", "Misfits", "Bad Religion"], "aliases": {}},
+        {"id": "mus_cantantes_latino", "consigna": "Los 10 cantantes latinos más reconocidos", "n": 10, "respuestas": ["Shakira", "Ricky Martin", "Enrique Iglesias", "Luis Miguel", "Juan Gabriel", "Selena", "Thalía", "Alejandro Fernández", "Marc Anthony", "J Balvin"], "aliases": {}},
+        {"id": "mus_instrumentos_percusion", "consigna": "Los 10 instrumentos de percusión más conocidos", "n": 10, "respuestas": ["Batería", "Tambor", "Bongó", "Conga", "Maracas", "Pandereta", "Címbalos", "Xilófono", "Timbales", "Cajón"], "aliases": {}},
+        {"id": "mus_bandas_pop", "consigna": "Las 10 bandas de pop más conocidas", "n": 10, "respuestas": ["ABBA", "Bee Gees", "Backstreet Boys", "Spice Girls", "NSYNC", "One Direction", "Coldplay", "Maroon 5", "The Beach Boys", "BTS"], "aliases": {}},
+        {"id": "mus_raperos", "consigna": "Los 10 raperos más conocidos de la historia", "n": 10, "respuestas": ["Tupac Shakur", "The Notorious B.I.G.", "Eminem", "Jay-Z", "Kanye West", "Snoop Dogg", "Dr. Dre", "Nas", "Drake", "50 Cent"], "aliases": {}},
+        {"id": "mus_bandas_argentinas", "consigna": "Las 10 bandas argentinas más reconocidas", "n": 10, "respuestas": ["Soda Stereo", "Sumo", "Los Redondos", "La Renga", "Divididos", "Bersuit Vergarabat", "Los Fabulosos Cadillacs", "Virus", "Enanitos Verdes", "Babasonicos"], "aliases": {"Los Redondos": ["Patricio Rey y sus Redonditos de Ricota"]}}
+      ]
+    },
+    {
+      "id": "deportes",
+      "name": "Deportes",
+      "consignas": [
+        {"id": "dep_ganadores_mundial", "consigna": "Los 8 países campeones del Mundial de Fútbol", "n": 8, "respuestas": ["Brasil", "Alemania", "Italia", "Argentina", "Uruguay", "Francia", "Inglaterra", "España"], "aliases": {}},
+        {"id": "dep_deportes_olimpicos", "consigna": "Los 12 deportes olímpicos más conocidos", "n": 12, "respuestas": ["Atletismo", "Natación", "Fútbol", "Baloncesto", "Tenis", "Ciclismo", "Gimnasia", "Boxeo", "Voleibol", "Hockey", "Rugby", "Golf"], "aliases": {"Baloncesto": ["Básquetbol", "Basketball"]}},
+        {"id": "dep_equipos_futbol", "consigna": "Los 10 equipos de fútbol europeos más reconocidos", "n": 10, "respuestas": ["Real Madrid", "Barcelona", "Manchester United", "Liverpool", "Bayern Múnich", "Juventus", "AC Milan", "Inter de Milán", "Chelsea", "Arsenal"], "aliases": {"Barcelona": ["FC Barcelona", "Barça"]}},
+        {"id": "dep_tenistas", "consigna": "Los 10 tenistas más reconocidos de la historia", "n": 10, "respuestas": ["Roger Federer", "Rafael Nadal", "Novak Djokovic", "Serena Williams", "Steffi Graf", "Pete Sampras", "Andre Agassi", "Björn Borg", "Rod Laver", "Martina Navratilova"], "aliases": {}},
+        {"id": "dep_equipos_nba", "consigna": "Los 10 equipos de la NBA más reconocidos", "n": 10, "respuestas": ["Los Angeles Lakers", "Boston Celtics", "Chicago Bulls", "Golden State Warriors", "Miami Heat", "New York Knicks", "San Antonio Spurs", "Brooklyn Nets", "Dallas Mavericks", "Denver Nuggets"], "aliases": {}},
+        {"id": "dep_jugadores_futbol", "consigna": "Los 10 futbolistas más reconocidos de la historia", "n": 10, "respuestas": ["Pelé", "Diego Maradona", "Lionel Messi", "Cristiano Ronaldo", "Johan Cruyff", "Franz Beckenbauer", "Ronaldo Nazário", "Zinedine Zidane", "George Best", "Alfredo Di Stéfano"], "aliases": {}},
+        {"id": "dep_ganadores_nba", "consigna": "Los 8 equipos con más campeonatos de la NBA", "n": 8, "respuestas": ["Boston Celtics", "Los Angeles Lakers", "Chicago Bulls", "Golden State Warriors", "San Antonio Spurs", "Miami Heat", "Detroit Pistons", "Philadelphia 76ers"], "aliases": {}},
+        {"id": "dep_grand_slam", "consigna": "Los 4 torneos de Grand Slam de tenis", "n": 4, "respuestas": ["Abierto de Australia", "Roland Garros", "Wimbledon", "Abierto de Estados Unidos"], "aliases": {"Roland Garros": ["French Open"], "Abierto de Estados Unidos": ["US Open"]}},
+        {"id": "dep_baloncesto_equipos", "consigna": "Los 10 equipos de baloncesto europeos más reconocidos", "n": 10, "respuestas": ["Real Madrid", "Barcelona", "Panathinaikos", "Olympiacos", "CSKA Moscú", "Fenerbahçe", "Maccabi Tel Aviv", "Baskonia", "Virtus Bologna", "ASVEL"], "aliases": {}},
+        {"id": "dep_futbol_argentino", "consigna": "Los 10 equipos de fútbol argentino más reconocidos", "n": 10, "respuestas": ["Boca Juniors", "River Plate", "Independiente", "Racing Club", "San Lorenzo", "Vélez Sarsfield", "Estudiantes de La Plata", "Newell's Old Boys", "Rosario Central", "Talleres"], "aliases": {}},
+        {"id": "dep_tenistas_argentinos", "consigna": "Los 8 tenistas argentinos más reconocidos", "n": 8, "respuestas": ["Juan Martín del Potro", "Guillermo Vilas", "David Nalbandian", "Gastón Gaudio", "José Luis Clerc", "Martín Jaite", "Diego Schwartzman", "Horacio Zeballos"], "aliases": {}},
+        {"id": "dep_futbolistas_argentinos", "consigna": "Los 10 futbolistas argentinos más reconocidos", "n": 10, "respuestas": ["Diego Maradona", "Lionel Messi", "Alfredo Di Stéfano", "Juan Román Riquelme", "Gabriel Batistuta", "Mario Kempes", "Daniel Passarella", "Carlos Tevez", "Javier Zanetti", "Sergio Agüero"], "aliases": {}},
+        {"id": "dep_deportes_individuales", "consigna": "Los 10 deportes individuales más conocidos", "n": 10, "respuestas": ["Tenis", "Golf", "Atletismo", "Natación", "Boxeo", "Ciclismo", "Gimnasia", "Esquí", "Surf", "Ajedrez"], "aliases": {}},
+        {"id": "dep_deportes_equipo", "consigna": "Los 10 deportes de equipo más conocidos", "n": 10, "respuestas": ["Fútbol", "Baloncesto", "Voleibol", "Rugby", "Hockey", "Béisbol", "Handball", "Waterpolo", "Fútbol americano", "Cricket"], "aliases": {"Baloncesto": ["Básquetbol"], "Handball": ["Balonmano"]}},
+        {"id": "dep_campeones_f1", "consigna": "Los 10 pilotos de Fórmula 1 con más campeonatos", "n": 10, "respuestas": ["Michael Schumacher", "Lewis Hamilton", "Juan Manuel Fangio", "Sebastian Vettel", "Alain Prost", "Ayrton Senna", "Jack Brabham", "Niki Lauda", "Nelson Piquet", "Max Verstappen"], "aliases": {}},
+        {"id": "dep_boxeadores", "consigna": "Los 10 boxeadores más reconocidos de la historia", "n": 10, "respuestas": ["Muhammad Ali", "Mike Tyson", "Joe Frazier", "Rocky Marciano", "Sugar Ray Leonard", "Manny Pacquiao", "Floyd Mayweather", "Julio César Chávez", "Carlos Monzón", "Oscar De La Hoya"], "aliases": {}},
+        {"id": "dep_grandes_premios_f1", "consigna": "Los 8 circuitos de Fórmula 1 más conocidos", "n": 8, "respuestas": ["Mónaco", "Monza", "Silverstone", "Spa-Francorchamps", "Interlagos", "Suzuka", "Circuito de las Américas", "Yas Marina"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "ciencia",
+      "name": "Ciencia",
+      "consignas": [
+        {"id": "cie_planetas", "consigna": "Los 8 planetas del sistema solar", "n": 8, "respuestas": ["Mercurio", "Venus", "Tierra", "Marte", "Júpiter", "Saturno", "Urano", "Neptuno"], "aliases": {}},
+        {"id": "cie_elementos_quimicos", "consigna": "Los 12 elementos químicos más conocidos", "n": 12, "respuestas": ["Hidrógeno", "Oxígeno", "Carbono", "Nitrógeno", "Hierro", "Oro", "Plata", "Sodio", "Calcio", "Potasio", "Helio", "Cloro"], "aliases": {}},
+        {"id": "cie_organos_cuerpo", "consigna": "Los 10 órganos principales del cuerpo humano", "n": 10, "respuestas": ["Corazón", "Pulmón", "Hígado", "Cerebro", "Riñón", "Estómago", "Intestino", "Páncreas", "Bazo", "Vejiga"], "aliases": {}},
+        {"id": "cie_animales_mamiferos", "consigna": "Los 12 mamíferos más conocidos", "n": 12, "respuestas": ["Perro", "Gato", "Caballo", "Vaca", "León", "Tigre", "Elefante", "Ballena", "Delfín", "Murciélago", "Oso", "Lobo"], "aliases": {}},
+        {"id": "cie_aves", "consigna": "Las 10 aves más conocidas", "n": 10, "respuestas": ["Águila", "Halcón", "Búho", "Cuervo", "Gorrión", "Paloma", "Loro", "Flamenco", "Pingüino", "Avestruz"], "aliases": {}},
+        {"id": "cie_animales_marinos", "consigna": "Los 10 animales marinos más conocidos", "n": 10, "respuestas": ["Ballena", "Delfín", "Tiburón", "Pulpo", "Medusa", "Tortuga marina", "Foca", "Morsa", "Cangrejo", "Estrella de mar"], "aliases": {}},
+        {"id": "cie_sistema_solar_cuerpos", "consigna": "Los 8 cuerpos celestes más conocidos del sistema solar (aparte de planetas)", "n": 8, "respuestas": ["Sol", "Luna", "Plutón", "Ceres", "Cometa Halley", "Cinturón de asteroides", "Vía Láctea", "Estrella polar"], "aliases": {}},
+        {"id": "cie_partes_celula", "consigna": "Las 8 partes principales de la célula", "n": 8, "respuestas": ["Núcleo", "Membrana celular", "Citoplasma", "Mitocondria", "Ribosoma", "Lisosoma", "Aparato de Golgi", "Retículo endoplasmático"], "aliases": {}},
+        {"id": "cie_enfermedades_conocidas", "consigna": "Las 10 enfermedades más conocidas", "n": 10, "respuestas": ["Gripe", "Resfriado", "Diabetes", "Hipertensión", "Cáncer", "COVID-19", "Viruela", "Sarampión", "Tuberculosis", "Malaria"], "aliases": {}},
+        {"id": "cie_vitaminas", "consigna": "Las 8 vitaminas más conocidas", "n": 8, "respuestas": ["Vitamina A", "Vitamina B", "Vitamina C", "Vitamina D", "Vitamina E", "Vitamina K", "Vitamina B12", "Ácido fólico"], "aliases": {}},
+        {"id": "cie_sistema_nervioso", "consigna": "Las 8 partes del sistema nervioso", "n": 8, "respuestas": ["Cerebro", "Cerebelo", "Bulbo raquídeo", "Médula espinal", "Nervios", "Neuronas", "Hipotálamo", "Tronco encefálico"], "aliases": {}},
+        {"id": "cie_teorias_cientificas", "consigna": "Las 8 teorías científicas más conocidas", "n": 8, "respuestas": ["Teoría de la relatividad", "Teoría de la evolución", "Teoría del Big Bang", "Teoría cuántica", "Teoría celular", "Teoría atómica", "Teoría de la gravitación universal", "Teoría de los gérmenes"], "aliases": {}},
+        {"id": "cie_cientificos_famosos", "consigna": "Los 10 científicos más famosos de la historia", "n": 10, "respuestas": ["Albert Einstein", "Isaac Newton", "Marie Curie", "Charles Darwin", "Galileo Galilei", "Nikola Tesla", "Stephen Hawking", "Louis Pasteur", "Gregor Mendel", "Nicolás Copérnico"], "aliases": {}},
+        {"id": "cie_estados_materia", "consigna": "Los 5 estados de la materia más conocidos", "n": 5, "respuestas": ["Sólido", "Líquido", "Gaseoso", "Plasma", "Condensado de Bose-Einstein"], "aliases": {}},
+        {"id": "cie_fenomenos_naturales", "consigna": "Los 10 fenómenos naturales más conocidos", "n": 10, "respuestas": ["Terremoto", "Tsunami", "Erupción volcánica", "Huracán", "Tornado", "Sequía", "Inundación", "Aurora boreal", "Arcoíris", "Eclipse"], "aliases": {}},
+        {"id": "cie_partes_planta", "consigna": "Las 8 partes de una planta", "n": 8, "respuestas": ["Raíz", "Tallo", "Hoja", "Flor", "Fruto", "Semilla", "Pétalo", "Sépalo"], "aliases": {}},
+        {"id": "cie_sistema_digestivo", "consigna": "Las 8 partes del sistema digestivo", "n": 8, "respuestas": ["Boca", "Esófago", "Estómago", "Intestino delgado", "Intestino grueso", "Hígado", "Páncreas", "Recto"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "historia",
+      "name": "Historia",
+      "consignas": [
+        {"id": "his_civilizaciones", "consigna": "Las 10 civilizaciones antiguas más conocidas", "n": 10, "respuestas": ["Egipcia", "Romana", "Griega", "Mesopotámica", "Maya", "Azteca", "Inca", "China", "Persa", "Fenicia"], "aliases": {}},
+        {"id": "his_presidentes_eeuu", "consigna": "Los 10 presidentes de Estados Unidos más conocidos", "n": 10, "respuestas": ["George Washington", "Abraham Lincoln", "Franklin D. Roosevelt", "John F. Kennedy", "Barack Obama", "Donald Trump", "Joe Biden", "Thomas Jefferson", "Ronald Reagan", "Theodore Roosevelt"], "aliases": {}},
+        {"id": "his_imperios", "consigna": "Los 10 imperios más importantes de la historia", "n": 10, "respuestas": ["Imperio Romano", "Imperio Bizantino", "Imperio Otomano", "Imperio Mongol", "Imperio Persa", "Imperio Macedonio", "Imperio Español", "Imperio Británico", "Imperio Ruso", "Imperio Carolingio"], "aliases": {}},
+        {"id": "his_guerras_mundiales", "consigna": "Los 8 países que participaron como principales en la Segunda Guerra Mundial", "n": 8, "respuestas": ["Alemania", "Estados Unidos", "Unión Soviética", "Reino Unido", "Francia", "Japón", "Italia", "China"], "aliases": {"Unión Soviética": ["URSS"]}},
+        {"id": "his_revoluciones", "consigna": "Las 8 revoluciones más conocidas de la historia", "n": 8, "respuestas": ["Revolución Francesa", "Revolución Rusa", "Revolución Industrial", "Revolución Americana", "Revolución Cubana", "Revolución Mexicana", "Revolución China", "Revolución de Mayo"], "aliases": {}},
+        {"id": "his_exploradores", "consigna": "Los 8 exploradores más conocidos de la historia", "n": 8, "respuestas": ["Cristóbal Colón", "Fernando de Magallanes", "Marco Polo", "Vasco da Gama", "Américo Vespucio", "Hernán Cortés", "Francisco Pizarro", "James Cook"], "aliases": {}},
+        {"id": "his_reyes_espana", "consigna": "Los 8 reyes de España más conocidos", "n": 8, "respuestas": ["Reyes Católicos", "Carlos I", "Felipe II", "Felipe IV", "Carlos II", "Felipe V", "Alfonso XIII", "Juan Carlos I"], "aliases": {}},
+        {"id": "his_presidentes_argentina", "consigna": "Los 10 presidentes argentinos más conocidos", "n": 10, "respuestas": ["Juan Domingo Perón", "Hipólito Yrigoyen", "Domingo Sarmiento", "Bartolomé Mitre", "Julio Argentino Roca", "Raúl Alfonsín", "Carlos Menem", "Néstor Kirchner", "Cristina Fernández de Kirchner", "Mauricio Macri"], "aliases": {}},
+        {"id": "his_independencias_america", "consigna": "Los 10 países que se independizaron de España en América", "n": 10, "respuestas": ["Argentina", "Bolivia", "Chile", "Colombia", "Costa Rica", "Ecuador", "El Salvador", "Guatemala", "México", "Perú"], "aliases": {}},
+        {"id": "his_personajes_historicos", "consigna": "Los 10 personajes históricos más conocidos", "n": 10, "respuestas": ["Napoleón Bonaparte", "Julio César", "Alejandro Magno", "Cleopatra", "Cristóbal Colón", "Winston Churchill", "Mahatma Gandhi", "Nelson Mandela", "Abraham Lincoln", "Juana de Arco"], "aliases": {}},
+        {"id": "his_edad_media", "consigna": "Los 8 hechos más conocidos de la Edad Media", "n": 8, "respuestas": ["Cruzadas", "Peste Negra", "Feudalismo", "Caída del Imperio Romano", "Reconquista", "Guerra de los Cien Años", "Imperio Bizantino", "Renacimiento"], "aliases": {}},
+        {"id": "his_tratados_paz", "consigna": "Los 8 tratados de paz más conocidos de la historia", "n": 8, "respuestas": ["Tratado de Versalles", "Tratado de Tordesillas", "Tratado de Utrecht", "Tratado de París", "Tratado de Roma", "Tratado de Maastricht", "Paz de Westfalia", "Tratado de Brest-Litovsk"], "aliases": {}},
+        {"id": "his_guerras_famosas", "consigna": "Las 10 guerras más famosas de la historia", "n": 10, "respuestas": ["Primera Guerra Mundial", "Segunda Guerra Mundial", "Guerra de Vietnam", "Guerra Civil Española", "Guerra Fría", "Guerra de Secesión", "Guerras Napoleónicas", "Guerra de los Cien Años", "Guerra del Golfo", "Guerra de las Malvinas"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "random",
+      "name": "Random",
+      "consignas": [
+        {"id": "ran_colores_arcoiris", "consigna": "Los 7 colores del arcoíris", "n": 7, "respuestas": ["Rojo", "Naranja", "Amarillo", "Verde", "Azul", "Índigo", "Violeta"], "aliases": {}},
+        {"id": "ran_animales_africa", "consigna": "Los 10 animales africanos más conocidos", "n": 10, "respuestas": ["León", "Elefante", "Jirafa", "Cebra", "Rinoceronte", "Hipopótamo", "Guepardo", "Hiena", "Búfalo", "Antílope"], "aliases": {}},
+        {"id": "ran_frutas", "consigna": "Las 12 frutas más conocidas", "n": 12, "respuestas": ["Manzana", "Banana", "Naranja", "Fresa", "Uva", "Pera", "Melón", "Sandía", "Piña", "Mango", "Durazno", "Cereza"], "aliases": {}},
+        {"id": "ran_medios_transporte", "consigna": "Los 10 medios de transporte más conocidos", "n": 10, "respuestas": ["Auto", "Tren", "Avión", "Barco", "Bicicleta", "Motocicleta", "Autobús", "Metro", "Tranvía", "Helicóptero"], "aliases": {"Auto": ["Coche", "Carro"]}},
+        {"id": "ran_profesiones", "consigna": "Las 12 profesiones u oficios más conocidos", "n": 12, "respuestas": ["Médico", "Abogado", "Ingeniero", "Docente", "Arquitecto", "Contador", "Policía", "Bombero", "Cocinero", "Electricista", "Plomero", "Carpintero"], "aliases": {}},
+        {"id": "ran_paises_america", "consigna": "Los 10 países más grandes de América por superficie", "n": 10, "respuestas": ["Canadá", "Estados Unidos", "Brasil", "Argentina", "México", "Perú", "Colombia", "Bolivia", "Venezuela", "Chile"], "aliases": {"Estados Unidos": ["EE.UU.", "USA"]}},
+        {"id": "ran_verduras", "consigna": "Las 10 verduras más conocidas", "n": 10, "respuestas": ["Tomate", "Lechuga", "Zanahoria", "Cebolla", "Papa", "Pimiento", "Brócoli", "Espinaca", "Pepino", "Calabaza"], "aliases": {"Papa": ["Patata"]}},
+        {"id": "ran_prendas_vestir", "consigna": "Las 10 prendas de vestir más conocidas", "n": 10, "respuestas": ["Camisa", "Pantalón", "Vestido", "Falda", "Campera", "Sweater", "Remera", "Zapatos", "Medias", "Sombrero"], "aliases": {"Campera": ["Chaqueta", "Abrigo"], "Remera": ["Camiseta"], "Sweater": ["Suéter", "Jersey"]}},
+        {"id": "ran_muebles", "consigna": "Los 10 muebles más conocidos", "n": 10, "respuestas": ["Silla", "Mesa", "Cama", "Sofá", "Armario", "Estantería", "Escritorio", "Mesita de luz", "Comedor", "Sillón"], "aliases": {"Armario": ["Ropero", "Closet"], "Mesita de luz": ["Mesa de noche"]}},
+        {"id": "ran_herramientas", "consigna": "Las 10 herramientas más conocidas", "n": 10, "respuestas": ["Martillo", "Destornillador", "Llave inglesa", "Alicate", "Serrucho", "Taladro", "Cinta métrica", "Nivel", "Lija", "Pala"], "aliases": {"Alicate": ["Pinza"], "Serrucho": ["Sierra"]}},
+        {"id": "ran_utiles_escolares", "consigna": "Los 10 útiles escolares más conocidos", "n": 10, "respuestas": ["Lápiz", "Bolígrafo", "Cuaderno", "Goma de borrar", "Regla", "Mochila", "Cartuchera", "Tijeras", "Pegamento", "Marcadores"], "aliases": {}},
+        {"id": "ran_electrodomesticos", "consigna": "Los 10 electrodomésticos más conocidos", "n": 10, "respuestas": ["Heladera", "Lavarropas", "Microondas", "Horno", "Televisor", "Aspiradora", "Licuadora", "Tostadora", "Cafetera", "Plancha"], "aliases": {"Heladera": ["Refrigerador", "Nevera"]}},
+        {"id": "ran_partes_casa", "consigna": "Las 10 partes de una casa más conocidas", "n": 10, "respuestas": ["Cocina", "Baño", "Dormitorio", "Living", "Comedor", "Garaje", "Jardín", "Terraza", "Pasillo", "Balcón"], "aliases": {"Living": ["Sala de estar"], "Dormitorio": ["Habitación", "Recámara"]}},
+        {"id": "ran_climas", "consigna": "Los 8 tipos de clima más conocidos", "n": 8, "respuestas": ["Tropical", "Desértico", "Mediterráneo", "Templado", "Polar", "Subtropical", "Ecuatorial", "Continental"], "aliases": {}},
+        {"id": "ran_estaciones_anio", "consigna": "Las 4 estaciones del año", "n": 4, "respuestas": ["Primavera", "Verano", "Otoño", "Invierno"], "aliases": {}},
+        {"id": "ran_dias_semana", "consigna": "Los 7 días de la semana", "n": 7, "respuestas": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"], "aliases": {}},
+        {"id": "ran_meses_anio", "consigna": "Los 12 meses del año", "n": 12, "respuestas": ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"], "aliases": {}},
+        {"id": "ran_planetas_enanos", "consigna": "Los 5 planetas enanos del sistema solar", "n": 5, "respuestas": ["Plutón", "Ceres", "Eris", "Haumea", "Makemake"], "aliases": {}},
+        {"id": "ran_sabores_helado", "consigna": "Los 10 sabores de helado más conocidos", "n": 10, "respuestas": ["Chocolate", "Vainilla", "Fresa", "Dulce de leche", "Limón", "Menta", "Café", "Banana", "Coco", "Tramontana"], "aliases": {}},
+        {"id": "ran_especias", "consigna": "Las 10 especias más conocidas", "n": 10, "respuestas": ["Sal", "Pimienta", "Orégano", "Comino", "Pimentón", "Canela", "Nuez moscada", "Clavo de olor", "Laurel", "Romero"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "gastronomia",
+      "name": "Gastronomía",
+      "consignas": [
+        {"id": "gas_pastas", "consigna": "Los 10 tipos de pasta más conocidos", "n": 10, "respuestas": ["Spaghetti", "Macarrones", "Fideos", "Lasaña", "Ravioles", "Ñoquis", "Penne", "Farfalle", "Tortellini", "Canelones"], "aliases": {"Macarrones": ["Macaroni"], "Fideos": ["Fideo"]}},
+        {"id": "gas_platos_italianos", "consigna": "Los 10 platos de la cocina italiana más conocidos", "n": 10, "respuestas": ["Pizza", "Lasaña", "Risotto", "Espaguetis a la boloñesa", "Ravioles", "Ñoquis", "Ossobuco", "Caprese", "Parmigiana", "Tiramisú"], "aliases": {"Espaguetis a la boloñesa": ["Spaghetti bolognese"]}},
+        {"id": "gas_platos_espanoles", "consigna": "Los 10 platos de la cocina española más conocidos", "n": 10, "respuestas": ["Paella", "Tortilla de patatas", "Gazpacho", "Jamón ibérico", "Croquetas", "Pulpo a la gallega", "Fabada", "Chorizo", "Tapas", "Churros"], "aliases": {}},
+        {"id": "gas_platos_mexicanos", "consigna": "Los 10 platos de la cocina mexicana más conocidos", "n": 10, "respuestas": ["Tacos", "Burritos", "Enchiladas", "Quesadillas", "Guacamole", "Nachos", "Tamales", "Chiles rellenos", "Pozole", "Mole"], "aliases": {}},
+        {"id": "gas_platos_argentinos", "consigna": "Los 10 platos de la cocina argentina más conocidos", "n": 10, "respuestas": ["Asado", "Empanadas", "Milanesa", "Locro", "Choripán", "Provoleta", "Humita", "Tamales", "Carbonada", "Dulce de leche"], "aliases": {}},
+        {"id": "gas_postres", "consigna": "Los 10 postres más conocidos", "n": 10, "respuestas": ["Helado", "Torta", "Flan", "Tiramisú", "Cheesecake", "Brownie", "Galletas", "Chocolate", "Dulce de leche", "Mousse"], "aliases": {"Torta": ["Pastel", "Bizcocho"]}},
+        {"id": "gas_bebidas", "consigna": "Las 10 bebidas más conocidas", "n": 10, "respuestas": ["Agua", "Café", "Té", "Jugo de naranja", "Cerveza", "Vino", "Refresco", "Leche", "Chocolate caliente", "Limonada"], "aliases": {"Refresco": ["Gaseosa", "Soda"]}},
+        {"id": "gas_quesos", "consigna": "Los 10 quesos más conocidos", "n": 10, "respuestas": ["Queso fresco", "Cheddar", "Mozzarella", "Parmesano", "Roquefort", "Brie", "Camembert", "Gouda", "Feta", "Manchego"], "aliases": {}},
+        {"id": "gas_platos_franceses", "consigna": "Los 10 platos de la cocina francesa más conocidos", "n": 10, "respuestas": ["Croissant", "Bagette", "Quiche", "Ratatouille", "Boeuf bourguignon", "Sopa de cebolla", "Cassoulet", "Foie gras", "Crème brûlée", "Coq au vin"], "aliases": {}},
+        {"id": "gas_platos_chinos", "consigna": "Los 10 platos de la cocina china más conocidos", "n": 10, "respuestas": ["Arroz frito", "Rollo de primavera", "Pato laqueado", "Chop suey", "Dim sum", "Kung pao", "Cerdo agridulce", "Sopa de aleta de tiburón", "Fideos chinos", "Wonton"], "aliases": {}},
+        {"id": "gas_platos_japoneses", "consigna": "Los 10 platos de la cocina japonesa más conocidos", "n": 10, "respuestas": ["Sushi", "Ramen", "Tempura", "Sashimi", "Yakitori", "Onigiri", "Udon", "Soba", "Okonomiyaki", "Tonkatsu"], "aliases": {}},
+        {"id": "gas_platos_peruanos", "consigna": "Los 10 platos de la cocina peruana más conocidos", "n": 10, "respuestas": ["Ceviche", "Lomo saltado", "Ají de gallina", "Causa rellena", "Anticuchos", "Pachamanca", "Arroz con pollo", "Rocoto relleno", "Tiradito", "Pisco sour"], "aliases": {}},
+        {"id": "gas_salsas", "consigna": "Las 10 salsas más conocidas", "n": 10, "respuestas": ["Mayonesa", "Ketchup", "Mostaza", "Salsa de tomate", "Salsa barbacoa", "Salsa de soja", "Pesto", "Salsa blanca", "Salsa picante", "Guacamole"], "aliases": {}},
+        {"id": "gas_tipos_pan", "consigna": "Los 10 tipos de pan más conocidos", "n": 10, "respuestas": ["Pan blanco", "Pan integral", "Baguette", "Pan de centeno", "Pan pita", "Pan de molde", "Chapata", "Pan de maíz", "Croissant", "Pan dulce"], "aliases": {}},
+        {"id": "gas_cortes_carne", "consigna": "Los 10 cortes de carne más conocidos", "n": 10, "respuestas": ["Asado", "Vacío", "Bife de chorizo", "Ojo de bife", "Tira de asado", "Colita de cuadril", "Peceto", "Lomo", "Bondiola", "Matambre"], "aliases": {}},
+        {"id": "gas_comidas_rapidas", "consigna": "Las 10 comidas rápidas más conocidas", "n": 10, "respuestas": ["Hamburguesa", "Pizza", "Papas fritas", "Perro caliente", "Sándwich", "Tacos", "Burritos", "Pollo frito", "Milanesa", "Empanada"], "aliases": {"Perro caliente": ["Hot dog", "Pancho"]}}
+      ]
+    },
+    {
+      "id": "arte",
+      "name": "Arte",
+      "consignas": [
+        {"id": "art_obras_famosas", "consigna": "Las 10 obras pictóricas más famosas de la historia", "n": 10, "respuestas": ["La Mona Lisa", "La última cena", "La noche estrellada", "El grito", "Guernica", "Las meninas", "Los girasoles", "La persistencia de la memoria", "El nacimiento de Venus", "La creación de Adán"], "aliases": {"La Mona Lisa": ["La Gioconda"]}},
+        {"id": "art_museos_visitados", "consigna": "Los 8 museos más visitados del mundo", "n": 8, "respuestas": ["Louvre", "Museo Británico", "Museo Metropolitano de Arte", "Museo Vaticano", "Museo del Prado", "Galería Uffizi", "Museo Hermitage", "Museo Nacional de China"], "aliases": {"Louvre": ["Museo del Louvre"], "Museo Metropolitano de Arte": ["The Met"]}},
+        {"id": "art_pintores_famosos", "consigna": "Los 10 pintores más famosos de la historia", "n": 10, "respuestas": ["Leonardo da Vinci", "Vincent van Gogh", "Pablo Picasso", "Miguel Ángel", "Claude Monet", "Salvador Dalí", "Frida Kahlo", "Diego Velázquez", "Francisco Goya", "Rembrandt"], "aliases": {}},
+        {"id": "art_maravillas_mundo", "consigna": "Las 7 maravillas del mundo moderno", "n": 7, "respuestas": ["Chichén Itzá", "Coliseo de Roma", "Cristo Redentor", "Gran Muralla China", "Machu Picchu", "Petra", "Taj Mahal"], "aliases": {}},
+        {"id": "art_maravillas_antiguas", "consigna": "Las 7 maravillas del mundo antiguo", "n": 7, "respuestas": ["Gran Pirámide de Guiza", "Jardines Colgantes de Babilonia", "Estatua de Zeus en Olimpia", "Templo de Artemisa en Éfeso", "Mausoleo de Halicarnaso", "Coloso de Rodas", "Faro de Alejandría"], "aliases": {}},
+        {"id": "art_monumentos_europa", "consigna": "Los 10 monumentos más visitados de Europa", "n": 10, "respuestas": ["Torre Eiffel", "Coliseo", "Sagrada Familia", "Big Ben", "Torre de Pisa", "Palacio de Versalles", "Catedral de Notre Dame", "Puerta de Brandeburgo", "Plaza de San Pedro", "Acrópolis de Atenas"], "aliases": {}},
+        {"id": "art_escultores", "consigna": "Los 8 escultores más famosos de la historia", "n": 8, "respuestas": ["Miguel Ángel", "Auguste Rodin", "Donatello", "Bernini", "Pablo Picasso", "Alberto Giacometti", "Henry Moore", "Constantin Brâncuși"], "aliases": {}},
+        {"id": "art_obras_escultura", "consigna": "Las 8 esculturas más famosas del mundo", "n": 8, "respuestas": ["David", "La Piedad", "El Pensador", "Venus de Milo", "La Victoria de Samotracia", "El Discóbolo", "La estatua de la Libertad", "El Moisés"], "aliases": {}},
+        {"id": "art_movimientos", "consigna": "Los 10 movimientos artísticos más conocidos", "n": 10, "respuestas": ["Renacimiento", "Barroco", "Impresionismo", "Cubismo", "Surrealismo", "Expresionismo", "Romanticismo", "Neoclasicismo", "Modernismo", "Pop Art"], "aliases": {}},
+        {"id": "art_museos_espana", "consigna": "Los 8 museos más conocidos de España", "n": 8, "respuestas": ["Museo del Prado", "Museo Reina Sofía", "Museo Thyssen", "Museo Guggenheim Bilbao", "Museo Picasso Barcelona", "Museo Dalí", "Museo Arqueológico Nacional", "Museo de Bellas Artes de Sevilla"], "aliases": {}},
+        {"id": "art_pintores_espanoles", "consigna": "Los 8 pintores españoles más famosos", "n": 8, "respuestas": ["Diego Velázquez", "Francisco Goya", "Pablo Picasso", "Salvador Dalí", "Joan Miró", "El Greco", "Bartolomé Esteban Murillo", "Joaquín Sorolla"], "aliases": {}},
+        {"id": "art_museos_america", "consigna": "Los 8 museos más conocidos de América", "n": 8, "respuestas": ["Museo Metropolitano de Arte", "Museo de Arte Moderno de Nueva York", "Museo Nacional de Antropología", "Museo del Oro", "Museo de Arte de São Paulo", "Museo Nacional de Bellas Artes", "Museo Malba", "Museo Frida Kahlo"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "name": "Tecnología",
+      "consignas": [
+        {"id": "tec_sistemas_operativos", "consigna": "Los 8 sistemas operativos más usados", "n": 8, "respuestas": ["Windows", "Android", "iOS", "macOS", "Linux", "Chrome OS", "Unix", "Ubuntu"], "aliases": {}},
+        {"id": "tec_empresas_tecnologicas", "consigna": "Las 10 empresas tecnológicas más valiosas del mundo", "n": 10, "respuestas": ["Apple", "Microsoft", "Google", "Amazon", "Meta", "Nvidia", "Tesla", "Samsung", "Intel", "IBM"], "aliases": {"Google": ["Alphabet"], "Meta": ["Facebook"]}},
+        {"id": "tec_redes_sociales", "consigna": "Las 10 redes sociales más conocidas", "n": 10, "respuestas": ["Facebook", "Instagram", "Twitter", "TikTok", "WhatsApp", "YouTube", "LinkedIn", "Snapchat", "Pinterest", "Reddit"], "aliases": {"Twitter": ["X"]}},
+        {"id": "tec_lenguajes_programacion", "consigna": "Los 10 lenguajes de programación más conocidos", "n": 10, "respuestas": ["Python", "Java", "JavaScript", "C++", "C#", "PHP", "Ruby", "Swift", "Kotlin", "Go"], "aliases": {}},
+        {"id": "tec_navegadores", "consigna": "Los 8 navegadores web más conocidos", "n": 8, "respuestas": ["Chrome", "Firefox", "Safari", "Edge", "Opera", "Internet Explorer", "Brave", "Vivaldi"], "aliases": {}},
+        {"id": "tec_inventos", "consigna": "Los 10 inventos más importantes de la historia", "n": 10, "respuestas": ["Rueda", "Imprenta", "Teléfono", "Bombilla", "Avión", "Computadora", "Internet", "Televisión", "Radio", "Automóvil"], "aliases": {"Computadora": ["Ordenador", "PC"]}},
+        {"id": "tec_redes_sociales_2", "consigna": "Las 10 aplicaciones de mensajería más conocidas", "n": 10, "respuestas": ["WhatsApp", "Telegram", "Messenger", "Signal", "WeChat", "Line", "Snapchat", "Discord", "Skype", "Zoom"], "aliases": {}},
+        {"id": "tec_marcas_celulares", "consigna": "Las 10 marcas de celulares más conocidas", "n": 10, "respuestas": ["Samsung", "Apple", "Xiaomi", "Huawei", "Motorola", "LG", "Sony", "Nokia", "Oppo", "OnePlus"], "aliases": {}},
+        {"id": "tec_marcas_autos", "consigna": "Las 10 marcas de autos más conocidas", "n": 10, "respuestas": ["Toyota", "Volkswagen", "Ford", "Chevrolet", "Honda", "BMW", "Mercedes-Benz", "Audi", "Nissan", "Hyundai"], "aliases": {}},
+        {"id": "tec_consolas", "consigna": "Las 10 consolas de videojuegos más conocidas", "n": 10, "respuestas": ["PlayStation", "Xbox", "Nintendo Switch", "Nintendo Wii", "Game Boy", "Nintendo DS", "Sega Genesis", "Atari 2600", "Nintendo 64", "GameCube"], "aliases": {}},
+        {"id": "tec_empresas_autos_electricos", "consigna": "Las 8 empresas de autos eléctricos más conocidas", "n": 8, "respuestas": ["Tesla", "BYD", "Nissan", "Chevrolet", "BMW", "Volkswagen", "Rivian", "Lucid Motors"], "aliases": {}},
+        {"id": "tec_almacenamiento_nube", "consigna": "Los 8 servicios de almacenamiento en la nube más conocidos", "n": 8, "respuestas": ["Google Drive", "Dropbox", "OneDrive", "iCloud", "Mega", "Box", "Amazon Drive", "MediaFire"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "naturaleza",
+      "name": "Naturaleza",
+      "consignas": [
+        {"id": "nat_animales_rapidos", "consigna": "Los 10 animales terrestres más rápidos del mundo", "n": 10, "respuestas": ["Guepardo", "Antílope", "León", "Caballo", "Liebre", "Galgo", "Avestruz", "Coyote", "Zorro", "Hiena"], "aliases": {}},
+        {"id": "nat_animales_grandes", "consigna": "Los 10 animales más grandes del mundo", "n": 10, "respuestas": ["Ballena azul", "Elefante africano", "Jirafa", "Tiburón ballena", "Cachalote", "Rinoceronte", "Hipopótamo", "Oso polar", "Cocodrilo", "Avestruz"], "aliases": {}},
+        {"id": "nat_maravillas_naturales", "consigna": "Las 7 maravillas naturales del mundo", "n": 7, "respuestas": ["Cataratas del Iguazú", "Amazonía", "Bahía de Ha Long", "Isla Jeju", "Parque Nacional de Komodo", "Puerto Princesa", "Montaña de la Mesa"], "aliases": {"Cataratas del Iguazú": ["Cataratas de Iguazú"]}},
+        {"id": "nat_arboles_famosos", "consigna": "Los 8 tipos de árboles más conocidos", "n": 8, "respuestas": ["Roble", "Pino", "Sauce", "Eucalipto", "Palmera", "Ciprés", "Abeto", "Olivo"], "aliases": {}},
+        {"id": "nat_flores", "consigna": "Las 10 flores más conocidas", "n": 10, "respuestas": ["Rosa", "Tulipán", "Girasol", "Margarita", "Orquídea", "Lirio", "Clavel", "Violeta", "Azucena", "Dalia"], "aliases": {}},
+        {"id": "nat_animales_peligro_extincion", "consigna": "Los 10 animales en peligro de extinción más conocidos", "n": 10, "respuestas": ["Oso polar", "Panda gigante", "Tigre de Bengala", "Rinoceronte negro", "Tortuga marina", "Gorila de montaña", "Elefante asiático", "Ballena azul", "Lince ibérico", "Koala"], "aliases": {}},
+        {"id": "nat_animales_domesticos", "consigna": "Los 10 animales domésticos más conocidos", "n": 10, "respuestas": ["Perro", "Gato", "Caballo", "Vaca", "Oveja", "Cabra", "Cerdo", "Gallina", "Conejo", "Pato"], "aliases": {}},
+        {"id": "nat_insectos", "consigna": "Los 10 insectos más conocidos", "n": 10, "respuestas": ["Hormiga", "Abeja", "Mosca", "Mosquito", "Mariposa", "Escarabajo", "Araña", "Cucaracha", "Grillo", "Libélula"], "aliases": {}},
+        {"id": "nat_animales_acuaticos", "consigna": "Los 10 animales acuáticos más conocidos", "n": 10, "respuestas": ["Ballena", "Delfín", "Tiburón", "Pulpo", "Medusa", "Tortuga marina", "Foca", "Morsa", "Cangrejo", "Pez espada"], "aliases": {}},
+        {"id": "nat_ecosistemas", "consigna": "Los 8 ecosistemas más conocidos", "n": 8, "respuestas": ["Selva tropical", "Desierto", "Sabana", "Tundra", "Bosque templado", "Océano", "Arrecife de coral", "Pantano"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "cultura_pop",
+      "name": "Cultura Pop",
+      "consignas": [
+        {"id": "pop_personajes_disney", "consigna": "Los 10 personajes de Disney más famosos", "n": 10, "respuestas": ["Mickey Mouse", "Minnie Mouse", "Donald Duck", "Goofy", "Pluto", "Ariel", "Simba", "Aladdín", "Elsa", "Buzz Lightyear"], "aliases": {"Donald Duck": ["Pato Donald"], "Goofy": ["Tribilín"]}},
+        {"id": "pop_series_tv", "consigna": "Las 10 series de televisión más vistas de la historia", "n": 10, "respuestas": ["Game of Thrones", "Breaking Bad", "Friends", "The Simpsons", "Stranger Things", "The Walking Dead", "Lost", "House of Cards", "The Big Bang Theory", "Grey's Anatomy"], "aliases": {"The Simpsons": ["Los Simpson"]}},
+        {"id": "pop_superheroes", "consigna": "Los 10 superhéroes más conocidos", "n": 10, "respuestas": ["Superman", "Batman", "Spider-Man", "Iron Man", "Captain America", "Wonder Woman", "Hulk", "Thor", "Flash", "Wolverine"], "aliases": {"Captain America": ["Capitán América"], "Wonder Woman": ["Mujer Maravilla"]}},
+        {"id": "pop_videojuegos", "consigna": "Los 10 videojuegos más famosos de la historia", "n": 10, "respuestas": ["Super Mario Bros", "Tetris", "Pac-Man", "Minecraft", "The Legend of Zelda", "Sonic the Hedgehog", "Grand Theft Auto", "Call of Duty", "FIFA", "Fortnite"], "aliases": {}},
+        {"id": "pop_dibujos_animados", "consigna": "Los 10 dibujos animados más conocidos", "n": 10, "respuestas": ["Los Simpson", "Tom y Jerry", "Scooby-Doo", "Los Picapiedra", "Dragon Ball", "Pokémon", "Bob Esponja", "Los Looney Tunes", "Paw Patrol", "Peppa Pig"], "aliases": {}},
+        {"id": "pop_anime", "consigna": "Los 10 animes más conocidos", "n": 10, "respuestas": ["Dragon Ball", "Naruto", "One Piece", "Attack on Titan", "Death Note", "Sailor Moon", "Pokémon", "Demon Slayer", "My Hero Academia", "Neon Genesis Evangelion"], "aliases": {}},
+        {"id": "pop_mangas", "consigna": "Los 8 mangas más vendidos de la historia", "n": 8, "respuestas": ["One Piece", "Golgo 13", "Dragon Ball", "Naruto", "Detective Conan", "Attack on Titan", "Slam Dunk", "Bleach"], "aliases": {}},
+        {"id": "pop_peliculas_animadas_3d", "consigna": "Las 10 películas animadas en 3D más conocidas", "n": 10, "respuestas": ["Toy Story", "Shrek", "Buscando a Nemo", "Los Increíbles", "Frozen", "Intensamente", "Coco", "Up", "Monstruos S.A.", "Madagascar"], "aliases": {}},
+        {"id": "pop_series_infantiles", "consigna": "Las 10 series infantiles más conocidas", "n": 10, "respuestas": ["Bob Esponja", "Paw Patrol", "Peppa Pig", "Dora la Exploradora", "Los Teletubbies", "Barney", "Plaza Sésamo", "Bluey", "PJ Masks", "La Casa de Mickey Mouse"], "aliases": {"Plaza Sésamo": ["Sesame Street"]}},
+        {"id": "pop_superheroes_dc", "consigna": "Los 8 superhéroes de DC más conocidos", "n": 8, "respuestas": ["Superman", "Batman", "Wonder Woman", "Flash", "Aquaman", "Green Lantern", "Robin", "Supergirl"], "aliases": {"Wonder Woman": ["Mujer Maravilla"], "Green Lantern": ["Linterna Verde"]}},
+        {"id": "pop_superheroes_marvel", "consigna": "Los 10 superhéroes de Marvel más conocidos", "n": 10, "respuestas": ["Spider-Man", "Iron Man", "Captain America", "Thor", "Hulk", "Black Widow", "Doctor Strange", "Black Panther", "Wolverine", "Deadpool"], "aliases": {"Captain America": ["Capitán América"], "Black Widow": ["Viuda Negra"], "Black Panther": ["Pantera Negra"]}}
+      ]
+    },
+    {
+      "id": "idiomas",
+      "name": "Idiomas",
+      "consignas": [
+        {"id": "idi_idiomas_hablados", "consigna": "Los 10 idiomas más hablados del mundo", "n": 10, "respuestas": ["Chino mandarín", "Español", "Inglés", "Hindi", "Árabe", "Bengalí", "Ruso", "Portugués", "Japonés", "Alemán"], "aliases": {"Chino mandarín": ["Mandarín"]}},
+        {"id": "idi_idiomas_onu", "consigna": "Los 6 idiomas oficiales de la ONU", "n": 6, "respuestas": ["Árabe", "Chino", "Español", "Francés", "Inglés", "Ruso"], "aliases": {}},
+        {"id": "idi_lenguas_latinas", "consigna": "Las 8 lenguas romances más conocidas", "n": 8, "respuestas": ["Español", "Portugués", "Francés", "Italiano", "Rumano", "Catalán", "Gallego", "Francoprovenzal"], "aliases": {}},
+        {"id": "idi_idiomas_europa", "consigna": "Los 10 idiomas más hablados de Europa", "n": 10, "respuestas": ["Ruso", "Alemán", "Francés", "Inglés", "Italiano", "Español", "Polaco", "Ucraniano", "Rumano", "Neerlandés"], "aliases": {}},
+        {"id": "idi_idiomas_america", "consigna": "Los 8 idiomas más hablados de América", "n": 8, "respuestas": ["Español", "Inglés", "Portugués", "Francés", "Quechua", "Guaraní", "Náhuatl", "Maya"], "aliases": {}},
+        {"id": "idi_idiomas_muertos", "consigna": "Las 8 lenguas muertas más conocidas", "n": 8, "respuestas": ["Latín", "Griego antiguo", "Sánscrito", "Arameo", "Egipcio antiguo", "Sumario", "Acadio", "Copto"], "aliases": {}},
+        {"id": "idi_escrituras", "consigna": "Los 8 sistemas de escritura más conocidos", "n": 8, "respuestas": ["Alfabeto latino", "Alfabeto cirílico", "Alfabeto griego", "Alfabeto árabe", "Alfabeto hebreo", "Caracteres chinos", "Escritura cuneiforme", "Jeroglíficos egipcios"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "mitologia",
+      "name": "Mitología",
+      "consignas": [
+        {"id": "mit_dioses_olimpo", "consigna": "Los 12 dioses del Olimpo", "n": 12, "respuestas": ["Zeus", "Hera", "Poseidón", "Deméter", "Atenea", "Apolo", "Artemisa", "Ares", "Afrodita", "Hefesto", "Hermes", "Hestia"], "aliases": {}},
+        {"id": "mit_dioses_egipcios", "consigna": "Los 8 dioses egipcios más conocidos", "n": 8, "respuestas": ["Ra", "Osiris", "Isis", "Horus", "Anubis", "Seth", "Thot", "Hathor"], "aliases": {}},
+        {"id": "mit_dioses_nordicos", "consigna": "Los 8 dioses nórdicos más conocidos", "n": 8, "respuestas": ["Odín", "Thor", "Loki", "Freya", "Frigg", "Balder", "Tyr", "Heimdall"], "aliases": {}},
+        {"id": "mit_dioses_romanos", "consigna": "Los 10 dioses romanos más conocidos", "n": 10, "respuestas": ["Júpiter", "Juno", "Neptuno", "Minerva", "Marte", "Venus", "Vulcano", "Mercurio", "Apolo", "Diana"], "aliases": {}},
+        {"id": "mit_criaturas_fantasticas", "consigna": "Las 10 criaturas fantásticas más conocidas", "n": 10, "respuestas": ["Dragón", "Unicornio", "Fénix", "Centauro", "Minotauro", "Sirena", "Hada", "Duende", "Vampiro", "Hombre lobo"], "aliases": {}},
+        {"id": "mit_heroes_mitologicos", "consigna": "Los 8 héroes mitológicos más conocidos", "n": 8, "respuestas": ["Hércules", "Aquiles", "Ulises", "Perseo", "Teseo", "Jasón", "Edipo", "Orfeo"], "aliases": {"Hércules": ["Heracles"], "Ulises": ["Odiseo"]}},
+        {"id": "mit_dioses_hindu", "consigna": "Los 8 dioses hindúes más conocidos", "n": 8, "respuestas": ["Brahma", "Vishnu", "Shiva", "Ganesha", "Krishna", "Rama", "Hanuman", "Lakshmi"], "aliases": {}},
+        {"id": "mit_dioses_aztecas", "consigna": "Los 8 dioses aztecas más conocidos", "n": 8, "respuestas": ["Huitzilopochtli", "Quetzalcóatl", "Tláloc", "Tezcatlipoca", "Xipe Tótec", "Mictlantecuhtli", "Tonatiuh", "Coatlicue"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "musica_clasica",
+      "name": "Música Clásica",
+      "consignas": [
+        {"id": "mc_compositores", "consigna": "Los 10 compositores clásicos más conocidos", "n": 10, "respuestas": ["Johann Sebastian Bach", "Wolfgang Amadeus Mozart", "Ludwig van Beethoven", "Frédéric Chopin", "Pyotr Ilyich Tchaikovsky", "Antonio Vivaldi", "Johannes Brahms", "Franz Schubert", "Giuseppe Verdi", "Richard Wagner"], "aliases": {}},
+        {"id": "mc_operas", "consigna": "Las 10 óperas más famosas de la historia", "n": 10, "respuestas": ["La Traviata", "La Bohème", "Carmen", "Don Giovanni", "La flauta mágica", "Rigoletto", "Aida", "Madama Butterfly", "Tosca", "El barbero de Sevilla"], "aliases": {}},
+        {"id": "mc_sinfonias", "consigna": "Las 10 sinfonías más famosas de la historia", "n": 10, "respuestas": ["Sinfonía n.º 9 (Beethoven)", "Sinfonía n.º 5 (Beethoven)", "Sinfonía n.º 40 (Mozart)", "Sinfonía n.º 41 (Mozart)", "Sinfonía n.º 6 (Tchaikovsky)", "Sinfonía n.º 9 (Dvořák)", "Sinfonía n.º 5 (Mahler)", "Sinfonía n.º 1 (Brahms)", "Sinfonía n.º 3 (Beethoven)", "Sinfonía n.º 7 (Beethoven)"], "aliases": {}},
+        {"id": "mc_instrumentos_orquesta", "consigna": "Las 4 familias de instrumentos de la orquesta", "n": 4, "respuestas": ["Cuerdas", "Maderas", "Metales", "Percusión"], "aliases": {}},
+        {"id": "mc_obras_conocidas", "consigna": "Las 10 obras clásicas más conocidas", "n": 10, "respuestas": ["Las cuatro estaciones (Vivaldi)", "El lago de los cisnes (Tchaikovsky)", "El cascanueces (Tchaikovsky)", "La cabalgata de las valquirias (Wagner)", "Claro de luna (Beethoven)", "Bolero (Ravel)", "Carmen (Bizet)", "La consagración de la primavera (Stravinsky)", "Requiem (Mozart)", "Marcha nupcial (Mendelssohn)"], "aliases": {}},
+        {"id": "mc_directores_orquesta", "consigna": "Los 8 directores de orquesta más conocidos", "n": 8, "respuestas": ["Herbert von Karajan", "Leonard Bernstein", "Gustavo Dudamel", "Daniel Barenboim", "Riccardo Muti", "Claudio Abbado", "Simon Rattle", "Valery Gergiev"], "aliases": {}},
+        {"id": "mc_instrumentos_clasicos", "consigna": "Los 10 instrumentos clásicos más conocidos", "n": 10, "respuestas": ["Violín", "Piano", "Violonchelo", "Flauta", "Clarinete", "Trompeta", "Arpa", "Oboe", "Viola", "Contrabajo"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "economia",
+      "name": "Economía",
+      "consignas": [
+        {"id": "eco_monedas_usadas", "consigna": "Las 10 monedas más usadas del mundo", "n": 10, "respuestas": ["Dólar estadounidense", "Euro", "Yen japonés", "Libra esterlina", "Yuan chino", "Franco suizo", "Dólar canadiense", "Dólar australiano", "Real brasileño", "Peso mexicano"], "aliases": {"Dólar estadounidense": ["Dólar", "USD"]}},
+        {"id": "eco_bancos_grandes", "consigna": "Los 8 bancos más grandes del mundo", "n": 8, "respuestas": ["ICBC", "China Construction Bank", "Agricultural Bank of China", "Bank of China", "JPMorgan Chase", "HSBC", "Citigroup", "Wells Fargo"], "aliases": {}},
+        {"id": "eco_bolsas_mundo", "consigna": "Las 8 bolsas de valores más importantes del mundo", "n": 8, "respuestas": ["NYSE", "Nasdaq", "Bolsa de Tokio", "Euronext", "Bolsa de Londres", "Bolsa de Shanghái", "Bolsa de Hong Kong", "Bolsa de Fráncfort"], "aliases": {"NYSE": ["Bolsa de Nueva York"]}},
+        {"id": "eco_empresas_mas_valiosas", "consigna": "Las 10 empresas más valiosas del mundo", "n": 10, "respuestas": ["Apple", "Microsoft", "Saudi Aramco", "Alphabet", "Amazon", "Nvidia", "Meta", "Tesla", "Berkshire Hathaway", "Eli Lilly"], "aliases": {}},
+        {"id": "eco_criptomonedas", "consigna": "Las 8 criptomonedas más conocidas", "n": 8, "respuestas": ["Bitcoin", "Ethereum", "Tether", "BNB", "Solana", "XRP", "Cardano", "Dogecoin"], "aliases": {}},
+        {"id": "eco_organismos_economicos", "consigna": "Los 8 organismos económicos internacionales más conocidos", "n": 8, "respuestas": ["FMI", "Banco Mundial", "OMC", "OCDE", "BID", "OPEP", "G20", "Foro Económico Mundial"], "aliases": {"FMI": ["Fondo Monetario Internacional"], "OMC": ["Organización Mundial del Comercio"], "OCDE": ["Organización para la Cooperación y el Desarrollo Económicos"]}},
+        {"id": "eco_impuestos", "consigna": "Los 6 tipos de impuestos más conocidos", "n": 6, "respuestas": ["IVA", "Impuesto a la renta", "Impuesto al patrimonio", "Impuestos aduaneros", "Impuesto a las ganancias", "Impuesto inmobiliario"], "aliases": {"IVA": ["Impuesto al valor agregado"]}}
+      ]
+    },
+    {
+      "id": "moda",
+      "name": "Moda",
+      "consignas": [
+        {"id": "mod_marcas_lujo", "consigna": "Las 10 marcas de lujo más conocidas", "n": 10, "respuestas": ["Chanel", "Louis Vuitton", "Gucci", "Prada", "Hermès", "Dior", "Rolex", "Cartier", "Versace", "Armani"], "aliases": {}},
+        {"id": "mod_disenadores", "consigna": "Los 8 diseñadores de moda más famosos", "n": 8, "respuestas": ["Coco Chanel", "Christian Dior", "Giorgio Armani", "Yves Saint Laurent", "Ralph Lauren", "Calvin Klein", "Donatella Versace", "Karl Lagerfeld"], "aliases": {}},
+        {"id": "mod_marcas_deportivas", "consigna": "Las 10 marcas deportivas más conocidas", "n": 10, "respuestas": ["Nike", "Adidas", "Puma", "Reebok", "Under Armour", "New Balance", "Converse", "Vans", "Fila", "Asics"], "aliases": {}},
+        {"id": "mod_tipos_zapatos", "consigna": "Los 10 tipos de zapatos más conocidos", "n": 10, "respuestas": ["Zapatillas", "Botas", "Sandalias", "Tacones", "Mocasines", "Ojotas", "Zapatos de vestir", "Botinetas", "Alpargatas", "Suecos"], "aliases": {"Zapatillas": ["Tenis", "Deportivos"], "Ojotas": ["Chanclas", "Chancletas"]}},
+        {"id": "mod_accesorios", "consigna": "Los 10 accesorios de moda más conocidos", "n": 10, "respuestas": ["Reloj", "Collar", "Pulsera", "Anillo", "Aretes", "Cinturón", "Bufanda", "Sombrero", "Gafas de sol", "Cartera"], "aliases": {"Aretes": ["Pendientes"], "Cartera": ["Bolso"]}},
+        {"id": "mod_telas", "consigna": "Las 10 telas más conocidas", "n": 10, "respuestas": ["Algodón", "Lana", "Seda", "Lino", "Cuero", "Poliéster", "Denim", "Terciopelo", "Gasa", "Satén"], "aliases": {"Denim": ["Jean", "Vaqueros"]}}
+      ]
+    },
+    {
+      "id": "ciencia_ficcion",
+      "name": "Ciencia Ficción",
+      "consignas": [
+        {"id": "cf_novelas_famosas", "consigna": "Las 10 novelas de ciencia ficción más famosas", "n": 10, "respuestas": ["1984", "Un mundo feliz", "Fahrenheit 451", "Fundación", "Dune", "Yo, Robot", "La guerra de los mundos", "El fin de la eternidad", "¿Sueñan los androides con ovejas eléctricas?", "La máquina del tiempo"], "aliases": {}},
+        {"id": "cf_peliculas_famosas", "consigna": "Las 10 películas de ciencia ficción más famosas", "n": 10, "respuestas": ["Star Wars", "Matrix", "Blade Runner", "Interestelar", "Origen", "E.T.", "Alien", "Terminator", "Volver al futuro", "2001: Odisea del espacio"], "aliases": {"Matrix": ["The Matrix"]}},
+        {"id": "cf_robots_cine", "consigna": "Los 8 robots más famosos del cine", "n": 8, "respuestas": ["R2-D2", "C-3PO", "Terminator", "Wall-E", "RoboCop", "Optimus Prime", "Baymax", "Hal 9000"], "aliases": {}},
+        {"id": "cf_naves_espaciales", "consigna": "Las 8 naves espaciales más famosas del cine", "n": 8, "respuestas": ["Halcón Milenario", "Enterprise", "X-Wing", "TIE Fighter", "Nostromo", "Serenity", "Discovery One", "Millennium Falcon"], "aliases": {"Halcón Milenario": ["Millennium Falcon"]}},
+        {"id": "cf_series_tv", "consigna": "Las 8 series de ciencia ficción más conocidas", "n": 8, "respuestas": ["Star Trek", "The Twilight Zone", "Black Mirror", "Stranger Things", "The X-Files", "Battlestar Galactica", "Doctor Who", "Westworld"], "aliases": {}},
+        {"id": "cf_autores", "consigna": "Los 8 autores de ciencia ficción más famosos", "n": 8, "respuestas": ["Isaac Asimov", "Arthur C. Clarke", "Ray Bradbury", "Philip K. Dick", "H.G. Wells", "Julio Verne", "Robert A. Heinlein", "Frank Herbert"], "aliases": {}},
+        {"id": "cf_videojuegos", "consigna": "Los 8 videojuegos de ciencia ficción más famosos", "n": 8, "respuestas": ["Halo", "Mass Effect", "StarCraft", "Half-Life", "Portal", "Fallout", "Cyberpunk 2077", "Metroid"], "aliases": {}}
+      ]
+    },
+    {
+      "id": "oficios",
+      "name": "Oficios",
+      "consignas": [
+        {"id": "ofi_oficios_tradicionales", "consigna": "Los 10 oficios tradicionales más conocidos", "n": 10, "respuestas": ["Carpintero", "Herrero", "Zapatero", "Sastre", "Panadero", "Albañil", "Electricista", "Plomero", "Pintor", "Mecánico"], "aliases": {}},
+        {"id": "ofi_herramientas_jardineria", "consigna": "Las 8 herramientas de jardinería más comunes", "n": 8, "respuestas": ["Pala", "Rastrillo", "Tijeras de podar", "Manguera", "Regadera", "Carretilla", "Azada", "Guantes"], "aliases": {}},
+        {"id": "ofi_herramientas_carpinteria", "consigna": "Las 8 herramientas de carpintería más comunes", "n": 8, "respuestas": ["Serrucho", "Martillo", "Cepillo", "Formón", "Lija", "Taladro", "Escuadra", "Metro"], "aliases": {}},
+        {"id": "ofi_profesiones_salud", "consigna": "Las 10 profesiones de la salud más conocidas", "n": 10, "respuestas": ["Médico", "Enfermero", "Odontólogo", "Farmacéutico", "Psicólogo", "Fisioterapeuta", "Nutricionista", "Kinesiólogo", "Paramédico", "Veterinario"], "aliases": {}},
+        {"id": "ofi_profesiones_justicia", "consigna": "Las 8 profesiones relacionadas con la justicia más conocidas", "n": 8, "respuestas": ["Abogado", "Juez", "Fiscal", "Defensor", "Notario", "Procurador", "Policía", "Perito"], "aliases": {}},
+        {"id": "ofi_profesiones_educacion", "consigna": "Las 8 profesiones relacionadas con la educación más conocidas", "n": 8, "respuestas": ["Docente", "Profesor", "Maestro", "Director", "Psicopedagogo", "Bibliotecario", "Tutor", "Rector"], "aliases": {}}
+      ]
+    }
+  ]
+}

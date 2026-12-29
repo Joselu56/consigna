@@ -1,0 +1,544 @@
+{
+  "categories": [
+    {
+      "id": "geografia",
+      "name": "Geografía",
+      "consignas": [
+        {
+          "id": "geo_paises_m",
+          "consigna": "Los 18 países soberanos que empiezan con la letra M",
+          "n": 18,
+          "respuestas": [
+            "Macedonia del Norte", "Madagascar", "Malasia", "Malaui",
+            "Maldivas", "Malí", "Malta", "Marruecos", "Mauricio",
+            "Mauritania", "México", "Micronesia", "Moldavia", "Mónaco",
+            "Mongolia", "Montenegro", "Mozambique", "Myanmar"
+          ],
+          "aliases": {
+            "Myanmar": ["Birmania"],
+            "Macedonia del Norte": ["Macedonia"]
+          }
+        },
+        {
+          "id": "geo_paises_s",
+          "consigna": "Los 19 países soberanos que empiezan con la letra S",
+          "n": 19,
+          "respuestas": [
+            "San Cristóbal y Nieves", "San Marino", "San Vicente y las Granadinas",
+            "Santa Lucía", "Santo Tomé y Príncipe", "Senegal", "Serbia",
+            "Seychelles", "Sierra Leona", "Singapur", "Siria", "Somalia",
+            "Sri Lanka", "Sudáfrica", "Sudán", "Sudán del Sur", "Suecia",
+            "Suiza", "Surinam"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "geo_exportadores_trigo",
+          "consigna": "Los 10 mayores exportadores de trigo del mundo (según USDA)",
+          "n": 10,
+          "respuestas": [
+            "Rusia", "Canadá", "Australia", "Estados Unidos",
+            "Ucrania", "Argentina", "Kazajistán", "Francia",
+            "Alemania", "India"
+          ],
+          "aliases": {
+            "Estados Unidos": ["EE.UU.", "USA"]
+          }
+        },
+        {
+          "id": "geo_capitales_europa",
+          "consigna": "Las 20 capitales de países europeos más pobladas",
+          "n": 20,
+          "respuestas": [
+            "Moscú", "Londres", "París", "Madrid", "Barcelona",
+            "San Petersburgo", "Roma", "Berlín", "Atenas", "Lisboa",
+            "Viena", "Bucarest", "Budapest", "Varsovia", "Estocolmo",
+            "Minsk", "Kiev", "Ámsterdam", "Bruselas", "Copenhague"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "geo_desiertos",
+          "consigna": "Los 10 desiertos más grandes del mundo por superficie",
+          "n": 10,
+          "respuestas": [
+            "Antártico", "Ártico", "Sahara", "Desierto de Arabia",
+            "Gobi", "Kalahari", "Patagonia", "Gran Desierto de Victoria",
+            "Karakum", "Taklamakán"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "geo_rios_mundo",
+          "consigna": "Los 10 ríos más largos del mundo",
+          "n": 10,
+          "respuestas": [
+            "Amazonas", "Nilo", "Yangtsé", "Misisipi-Misuri",
+            "Yeniséi", "Río Amarillo", "Obi", "Paraná",
+            "Mekong", "Amur"
+          ],
+          "aliases": {
+            "Misisipi-Misuri": ["Misisipi", "Misuri"]
+          }
+        },
+        {
+          "id": "geo_paises_america_superficie",
+          "consigna": "Los 10 países más grandes de América por superficie",
+          "n": 10,
+          "respuestas": [
+            "Canadá", "Estados Unidos", "Brasil", "Argentina",
+            "México", "Perú", "Colombia", "Bolivia",
+            "Venezuela", "Chile"
+          ],
+          "aliases": {
+            "Estados Unidos": ["EE.UU.", "USA"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "name": "Cine",
+      "consignas": [
+        {
+          "id": "cine_brad_pitt",
+          "consigna": "Las 15 películas más conocidas donde actuó Brad Pitt",
+          "n": 15,
+          "respuestas": [
+            "Thelma & Louise", "Entrevista con el vampiro", "Se7en",
+            "12 monos", "El club de la lucha", "Snatch", "Ocean's Eleven",
+            "Troya", "Sr. y Sra. Smith", "El curioso caso de Benjamin Button",
+            "Bastardos sin gloria", "Guerra mundial Z",
+            "Había una vez en Hollywood", "Deadpool 2", "Moneyball"
+          ],
+          "aliases": {
+            "Se7en": ["Seven", "Pecados capitales"]
+          }
+        },
+        {
+          "id": "cine_sagas_taquilleras",
+          "consigna": "Las 10 sagas de películas más taquilleras de la historia",
+          "n": 10,
+          "respuestas": [
+            "Avatar", "Star Wars", "Jurassic World", "Spider-Man",
+            "El señor de los anillos", "El Hobbit", "Deadpool",
+            "Batman: El caballero de la noche", "Vengadores",
+            "Rápido y furioso"
+          ],
+          "aliases": {
+            "Vengadores": ["Avengers", "Los Vengadores"]
+          }
+        },
+        {
+          "id": "cine_directores",
+          "consigna": "Los 12 directores de cine más reconocidos de la historia",
+          "n": 12,
+          "respuestas": [
+            "Steven Spielberg", "Martin Scorsese", "Quentin Tarantino",
+            "Christopher Nolan", "James Cameron", "Ridley Scott",
+            "Alfred Hitchcock", "Francis Ford Coppola", "Pedro Almodóvar",
+            "Guillermo del Toro", "Stanley Kubrick", "Woody Allen"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "cine_peliculas_oscar",
+          "consigna": "Las 13 películas ganadoras del Óscar a Mejor Película más conocidas",
+          "n": 13,
+          "respuestas": [
+            "Titanic", "Gladiador", "El señor de los anillos: El retorno del rey",
+            "Forrest Gump", "El padrino", "La lista de Schindler",
+            "Braveheart", "Slumdog Millionaire", "El discurso del rey",
+            "Birdman", "Moonlight", "Parásitos", "Nomadland"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "cine_actores",
+          "consigna": "Los 12 actores de Hollywood más reconocidos",
+          "n": 12,
+          "respuestas": [
+            "Tom Hanks", "Leonardo DiCaprio", "Brad Pitt", "Robert De Niro",
+            "Al Pacino", "Meryl Streep", "Scarlett Johansson", "Tom Cruise",
+            "Denzel Washington", "Morgan Freeman", "Anthony Hopkins",
+            "Jack Nicholson"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "cine_peliculas_animadas",
+          "consigna": "Las 10 películas animadas más reconocidas de Disney/Pixar",
+          "n": 10,
+          "respuestas": [
+            "El Rey León", "Toy Story", "Buscando a Nemo", "Shrek",
+            "Frozen", "Up", "Coco", "Intensamente", "Los Increíbles",
+            "La Bella y la Bestia"
+          ],
+          "aliases": {}
+        }
+      ]
+    },
+    {
+      "id": "literatura",
+      "name": "Literatura",
+      "consignas": [
+        {
+          "id": "lit_coelho",
+          "consigna": "Los 10 libros más conocidos de Paulo Coelho",
+          "n": 10,
+          "respuestas": [
+            "El Alquimista", "El peregrino de Compostela",
+            "El demonio y la señorita Prym", "El don supremo",
+            "El manuscrito encontrado en Accra", "El vencedor está solo",
+            "El zahir", "La bruja de Portobello", "La espía",
+            "Hippie"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "lit_novelas_clasicas",
+          "consigna": "Las 12 novelas clásicas más conocidas de la literatura universal",
+          "n": 12,
+          "respuestas": [
+            "Don Quijote de la Mancha", "Cien años de soledad",
+            "Orgullo y prejuicio", "Crimen y castigo", "Guerra y paz",
+            "Moby Dick", "La Odisea", "Romeo y Julieta",
+            "El gran Gatsby", "1984", "Un mundo feliz",
+            "Madame Bovary"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "lit_autores_latam",
+          "consigna": "Los 10 autores latinoamericanos más reconocidos",
+          "n": 10,
+          "respuestas": [
+            "Gabriel García Márquez", "Julio Cortázar", "Jorge Luis Borges",
+            "Mario Vargas Llosa", "Pablo Neruda", "Isabel Allende",
+            "Octavio Paz", "Carlos Fuentes", "Roberto Bolaño",
+            "Alejandra Pizarnik"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "lit_escritores_mundo",
+          "consigna": "Los 10 escritores universales más reconocidos",
+          "n": 10,
+          "respuestas": [
+            "William Shakespeare", "Miguel de Cervantes", "Charles Dickens",
+            "León Tolstói", "Fiódor Dostoyevski", "Franz Kafka",
+            "Ernest Hemingway", "Jane Austen", "George Orwell",
+            "Mark Twain"
+          ],
+          "aliases": {}
+        }
+      ]
+    },
+    {
+      "id": "musica",
+      "name": "Música",
+      "consignas": [
+        {
+          "id": "mus_orquesta_lso",
+          "consigna": "Los 15 instrumentos principales de la Orquesta Sinfónica de Londres",
+          "n": 15,
+          "respuestas": [
+            "Violín", "Viola", "Violonchelo", "Contrabajo",
+            "Flauta", "Flautín", "Oboe", "Corno inglés",
+            "Clarinete", "Fagot", "Trompa", "Trompeta",
+            "Trombón", "Tuba", "Timbales"
+          ],
+          "aliases": {
+            "Violonchelo": ["Chelo", "Cello"],
+            "Flautín": ["Piccolo"]
+          }
+        },
+        {
+          "id": "mus_bandas_historicas",
+          "consigna": "Las 10 bandas de rock más históricas e influyentes",
+          "n": 10,
+          "respuestas": [
+            "The Beatles", "The Rolling Stones", "Led Zeppelin",
+            "Pink Floyd", "Queen", "AC/DC", "The Who",
+            "Deep Purple", "Black Sabbath", "Nirvana"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "mus_instrumentos_cuerda",
+          "consigna": "Los 10 instrumentos de cuerda más conocidos",
+          "n": 10,
+          "respuestas": [
+            "Guitarra", "Violín", "Viola", "Violonchelo",
+            "Contrabajo", "Arpa", "Piano", "Ukelele",
+            "Mandolina", "Banjo"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "mus_generos_musicales",
+          "consigna": "Los 10 géneros musicales más conocidos",
+          "n": 10,
+          "respuestas": [
+            "Rock", "Pop", "Jazz", "Blues", "Clásica",
+            "Reggae", "Hip hop", "Country", "Electrónica",
+            "Salsa"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "mus_cantantes_solitistas",
+          "consigna": "Los 10 cantantes solistas más reconocidos de la historia",
+          "n": 10,
+          "respuestas": [
+            "Michael Jackson", "Madonna", "Elton John", "Freddie Mercury",
+            "Frank Sinatra", "Elvis Presley", "Bob Dylan", "David Bowie",
+            "Shakira", "Beyoncé"
+          ],
+          "aliases": {}
+        }
+      ]
+    },
+    {
+      "id": "deportes",
+      "name": "Deportes",
+      "consignas": [
+        {
+          "id": "dep_ganadores_mundial",
+          "consigna": "Los 8 países campeones del Mundial de Fútbol",
+          "n": 8,
+          "respuestas": [
+            "Brasil", "Alemania", "Italia", "Argentina",
+            "Uruguay", "Francia", "Inglaterra", "España"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "dep_deportes_olimpicos",
+          "consigna": "Los 12 deportes olímpicos más conocidos",
+          "n": 12,
+          "respuestas": [
+            "Atletismo", "Natación", "Fútbol", "Baloncesto",
+            "Tenis", "Ciclismo", "Gimnasia", "Boxeo",
+            "Voleibol", "Hockey", "Rugby", "Golf"
+          ],
+          "aliases": {
+            "Baloncesto": ["Básquetbol", "Basketball"]
+          }
+        },
+        {
+          "id": "dep_equipos_futbol",
+          "consigna": "Los 10 equipos de fútbol europeos más reconocidos",
+          "n": 10,
+          "respuestas": [
+            "Real Madrid", "Barcelona", "Manchester United",
+            "Liverpool", "Bayern Múnich", "Juventus",
+            "AC Milan", "Inter de Milán", "Chelsea", "Arsenal"
+          ],
+          "aliases": {
+            "Barcelona": ["FC Barcelona", "Barça"]
+          }
+        },
+        {
+          "id": "dep_tenistas",
+          "consigna": "Los 10 tenistas más reconocidos de la historia",
+          "n": 10,
+          "respuestas": [
+            "Roger Federer", "Rafael Nadal", "Novak Djokovic",
+            "Serena Williams", "Steffi Graf", "Pete Sampras",
+            "Andre Agassi", "Björn Borg", "Rod Laver",
+            "Martina Navratilova"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "dep_equipos_nba",
+          "consigna": "Los 10 equipos de la NBA más reconocidos",
+          "n": 10,
+          "respuestas": [
+            "Los Angeles Lakers", "Boston Celtics", "Chicago Bulls",
+            "Golden State Warriors", "Miami Heat", "New York Knicks",
+            "San Antonio Spurs", "Brooklyn Nets", "Dallas Mavericks",
+            "Denver Nuggets"
+          ],
+          "aliases": {}
+        }
+      ]
+    },
+    {
+      "id": "ciencia",
+      "name": "Ciencia",
+      "consignas": [
+        {
+          "id": "cie_planetas",
+          "consigna": "Los 8 planetas del sistema solar",
+          "n": 8,
+          "respuestas": [
+            "Mercurio", "Venus", "Tierra", "Marte",
+            "Júpiter", "Saturno", "Urano", "Neptuno"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "cie_elementos_quimicos",
+          "consigna": "Los 12 elementos químicos más conocidos",
+          "n": 12,
+          "respuestas": [
+            "Hidrógeno", "Oxígeno", "Carbono", "Nitrógeno",
+            "Hierro", "Oro", "Plata", "Sodio", "Calcio",
+            "Potasio", "Helio", "Cloro"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "cie_organos_cuerpo",
+          "consigna": "Los 10 órganos principales del cuerpo humano",
+          "n": 10,
+          "respuestas": [
+            "Corazón", "Pulmón", "Hígado", "Cerebro",
+            "Riñón", "Estómago", "Intestino", "Páncreas",
+            "Bazo", "Vejiga"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "cie_animales_mamiferos",
+          "consigna": "Los 12 mamíferos más conocidos",
+          "n": 12,
+          "respuestas": [
+            "Perro", "Gato", "Caballo", "Vaca", "León",
+            "Tigre", "Elefante", "Ballena", "Delfín",
+            "Murciélago", "Oso", "Lobo"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "cie_aves",
+          "consigna": "Las 10 aves más conocidas",
+          "n": 10,
+          "respuestas": [
+            "Águila", "Halcón", "Búho", "Cuervo", "Gorrión",
+            "Paloma", "Loro", "Flamenco", "Pingüino", "Avestruz"
+          ],
+          "aliases": {}
+        }
+      ]
+    },
+    {
+      "id": "historia",
+      "name": "Historia",
+      "consignas": [
+        {
+          "id": "his_civilizaciones",
+          "consigna": "Las 10 civilizaciones antiguas más conocidas",
+          "n": 10,
+          "respuestas": [
+            "Egipcia", "Romana", "Griega", "Mesopotámica",
+            "Maya", "Azteca", "Inca", "China", "Persa",
+            "Fenicia"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "his_presidentes_eeuu",
+          "consigna": "Los 10 presidentes de Estados Unidos más conocidos",
+          "n": 10,
+          "respuestas": [
+            "George Washington", "Abraham Lincoln", "Franklin D. Roosevelt",
+            "John F. Kennedy", "Barack Obama", "Donald Trump",
+            "Joe Biden", "Thomas Jefferson", "Ronald Reagan",
+            "Theodore Roosevelt"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "his_imperios",
+          "consigna": "Los 10 imperios más importantes de la historia",
+          "n": 10,
+          "respuestas": [
+            "Imperio Romano", "Imperio Bizantino", "Imperio Otomano",
+            "Imperio Mongol", "Imperio Persa", "Imperio Macedonio",
+            "Imperio Español", "Imperio Británico", "Imperio Ruso",
+            "Imperio Carolingio"
+          ],
+          "aliases": {}
+        }
+      ]
+    },
+    {
+      "id": "random",
+      "name": "Random",
+      "consignas": [
+        {
+          "id": "ran_colores_arcoiris",
+          "consigna": "Los 7 colores del arcoíris",
+          "n": 7,
+          "respuestas": [
+            "Rojo", "Naranja", "Amarillo", "Verde",
+            "Azul", "Índigo", "Violeta"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "ran_animales_africa",
+          "consigna": "Los 10 animales africanos más conocidos",
+          "n": 10,
+          "respuestas": [
+            "León", "Elefante", "Jirafa", "Cebra",
+            "Rinoceronte", "Hipopótamo", "Guepardo", "Hiena",
+            "Búfalo", "Antílope"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "ran_frutas",
+          "consigna": "Las 12 frutas más conocidas",
+          "n": 12,
+          "respuestas": [
+            "Manzana", "Banana", "Naranja", "Fresa",
+            "Uva", "Pera", "Melón", "Sandía", "Piña",
+            "Mango", "Durazno", "Cereza"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "ran_medios_transporte",
+          "consigna": "Los 10 medios de transporte más conocidos",
+          "n": 10,
+          "respuestas": [
+            "Auto", "Tren", "Avión", "Barco",
+            "Bicicleta", "Motocicleta", "Autobús", "Metro",
+            "Tranvía", "Helicóptero"
+          ],
+          "aliases": {
+            "Auto": ["Coche", "Carro"]
+          }
+        },
+        {
+          "id": "ran_profesiones",
+          "consigna": "Las 12 profesiones u oficios más conocidos",
+          "n": 12,
+          "respuestas": [
+            "Médico", "Abogado", "Ingeniero", "Docente",
+            "Arquitecto", "Contador", "Policía", "Bombero",
+            "Cocinero", "Electricista", "Plomero", "Carpintero"
+          ],
+          "aliases": {}
+        },
+        {
+          "id": "ran_paises_america",
+          "consigna": "Los 10 países más grandes de América por superficie",
+          "n": 10,
+          "respuestas": [
+            "Canadá", "Estados Unidos", "Brasil", "Argentina",
+            "México", "Perú", "Colombia", "Bolivia",
+            "Venezuela", "Chile"
+          ],
+          "aliases": {
+            "Estados Unidos": ["EE.UU.", "USA"]
+          }
+        }
+      ]
+    }
+  ]
+}
